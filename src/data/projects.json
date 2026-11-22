@@ -1,5 +1,53 @@
 [
 	{
+		"title": "GymRat",
+		"slug": "gymrat",
+		"description": {
+			"de": "Trainingstagebuch mit Login, gebaut mit React und TypeScript. Jeder Nutzer erfasst seine Workouts mit Übungen, bearbeitet sie direkt in der Liste und verfolgt seinen Fortschritt über Wochenstatistik, Wochenziel und persönliche Rekorde.",
+			"en": "A training journal with login, built with React and TypeScript. Each user logs workouts with exercises, edits them directly in the list and follows their progress through weekly statistics, a weekly goal and personal records."
+		},
+		"highlights": {
+			"de": [
+				"Login mit einer JSON-Datei als Fake-Datenbank; jeder Nutzer sieht nur seine eigenen Workouts und Vorlagen",
+				"Workout-Formular mit dynamischer Übungsliste (React Hook Form, useFieldArray) und Bearbeitung direkt in der Karte",
+				"Wochenstatistik, Wochenziel mit Fortschrittsbalken und persönliche Rekorde, alles aus den Daten berechnet",
+				"Workout-Vorlagen speichern, mit einem Klick ins Formular laden und wieder löschen"
+			],
+			"en": [
+				"Login with a JSON file as a fake database; each user only sees their own workouts and templates",
+				"Workout form with a dynamic list of exercises (React Hook Form, useFieldArray) and inline editing in the card",
+				"Weekly statistics, a weekly goal with a progress bar and personal records, all calculated from the data",
+				"Save workouts as templates, load them into the form with one click and delete them again"
+			]
+		},
+		"learned": {
+			"de": [
+				"React mit TypeScript: Typen für Props, State und Reducer-Aktionen, und TS-Typen aus einer einzigen Liste von Werten ableiten",
+				"Globalen State mit drei Contexts und useReducer aufbauen, mit eigenen Hooks wie useAuth und useWorkout",
+				"Bewusst entscheiden, was global, was lokal und was berechnet ist, statt alles im State zu speichern",
+				"Eine Aufgabe sinnvoll anpassen: Recoil wird nicht mehr gepflegt, deshalb habe ich dieselben Ideen mit Context und useReducer umgesetzt"
+			],
+			"en": [
+				"React with TypeScript: types for props, state and reducer actions, and deriving TS types from a single list of values",
+				"Building global state with three contexts and useReducer, with custom hooks like useAuth and useWorkout",
+				"Deciding on purpose what is global, what is local and what is calculated, instead of storing everything in state",
+				"Adapting an assignment with good reason: Recoil is no longer maintained, so I implemented the same ideas with Context and useReducer"
+			]
+		},
+		"technologies": [
+			"React",
+			"TypeScript",
+			"React Hook Form",
+			"Context API",
+			"localStorage",
+			"Bootstrap"
+		],
+		"image": "/images/gymrat.jpg",
+		"github": "https://github.com/adelhokulic/gymrat",
+		"demo": "https://gymrat-seven.vercel.app",
+		"featured": true
+	},
+	{
 		"title": "RecipeHub",
 		"slug": "recipe-hub",
 		"description": {
@@ -231,7 +279,7 @@
 		"image": "/images/music-catalog.jpg",
 		"github": "https://github.com/adelhokulic/music-catalog",
 		"demo": "https://music-catalog-eosin.vercel.app",
-		"featured": true
+		"featured": false
 	},
 	{
 		"title": "Calorie Counter",
