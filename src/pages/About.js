@@ -36,9 +36,19 @@ const About = () => {
 					</p>
 					<p className="text-body-secondary mb-3">{t.about.text1}</p>
 					<p className="text-body-secondary mb-4">{t.about.text2}</p>
-					<Button as={Link} to="/contact" size="lg">
-						{t.about.cta}
-					</Button>
+					<div className="d-flex flex-wrap gap-2">
+						<Button as={Link} to="/contact" size="lg">
+							{t.about.cta}
+						</Button>
+						<Button
+							href="/Lebenslauf-Adel-Hokulic.pdf"
+							download
+							size="lg"
+							variant="outline-secondary"
+						>
+							{t.cv.download}
+						</Button>
+					</div>
 				</Col>
 
 				<Col lg={5}>
@@ -53,6 +63,25 @@ const About = () => {
 								);
 							})}
 						</div>
+					</div>
+
+					<div className="bento-card h-auto mt-4">
+						<p className="bento-label">{t.about.languagesTitle}</p>
+						<ul className="list-unstyled mb-0 d-flex flex-column gap-3">
+							{t.about.languages.map((item) => {
+								return (
+									<li
+										key={item.name}
+										className="d-flex justify-content-between align-items-center"
+									>
+										<span className="fw-semibold">{item.name}</span>
+										<span className="tech-pill tech-pill--sm">
+											{item.level}
+										</span>
+									</li>
+								);
+							})}
+						</ul>
 					</div>
 				</Col>
 			</Row>

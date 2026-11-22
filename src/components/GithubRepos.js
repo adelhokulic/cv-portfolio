@@ -9,7 +9,7 @@ import Reveal from "./Reveal";
 import { useLanguage } from "../context/LanguageContext";
 
 const GITHUB_API_URL =
-	"https://api.github.com/users/adelhokulic/repos?sort=updated&per_page=6";
+	"https://api.github.com/users/adelhokulic/repos?sort=updated&per_page=30";
 
 const GithubRepos = () => {
 	const { t } = useLanguage();
@@ -26,7 +26,11 @@ const GithubRepos = () => {
 					signal: controller.signal,
 				});
 				const data = response.data;
-				setRepos(data.filter((repo) => repo.fork === false));
+				setRepos(
+					data
+						.filter((repo) => repo.fork === false && repo.description)
+						.slice(0, 6),
+				);
 			} catch (error) {
 				if (axios.isCancel(error)) return;
 				setHasError(true);

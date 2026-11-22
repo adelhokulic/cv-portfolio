@@ -92,6 +92,21 @@ const ProjectDetail = () => {
 							})}
 						</Row>
 					</section>
+
+					{project.learned && (
+						<section className="mt-5">
+							<h2 className="section-title mb-4">{t.projectDetail.learned}</h2>
+							<Reveal>
+								<div className="bento-card h-auto p-4 p-lg-5">
+									<ol className="learned-list mb-0">
+										{project.learned[language].map((item) => {
+											return <li key={item}>{item}</li>;
+										})}
+									</ol>
+								</div>
+							</Reveal>
+						</section>
+					)}
 				</article>
 			</Col>
 		</Row>

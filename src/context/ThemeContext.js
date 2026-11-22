@@ -5,7 +5,9 @@ const ThemeContext = createContext();
 export const ThemeProvider = ({ children }) => {
 	const [theme, setTheme] = useState(() => {
 		if (localStorage.getItem("theme") === null) {
-			return "dark";
+			return window.matchMedia("(prefers-color-scheme: dark)").matches
+				? "dark"
+				: "light";
 		} else return localStorage.getItem("theme");
 	});
 	useEffect(() => {

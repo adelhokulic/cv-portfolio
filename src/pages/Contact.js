@@ -52,6 +52,12 @@ const Contact = () => {
 							<p className="fw-semibold mb-0">📍 {t.contact.location}</p>
 						</div>
 						<div>
+							<p className="bento-label mb-1">E-Mail</p>
+							<a href="mailto:adelhokulic23@gmail.com">
+								adelhokulic23@gmail.com
+							</a>
+						</div>
+						<div>
 							<p className="bento-label mb-1">GitHub</p>
 							<a
 								href="https://github.com/adelhokulic"
@@ -67,6 +73,17 @@ const Contact = () => {
 								<span className="status-dot" aria-hidden="true"></span>
 								{t.contact.availability}
 							</span>
+						</div>
+						<div>
+							<p className="bento-label mb-2">{t.cv.title}</p>
+							<Button
+								href="/Lebenslauf-Adel-Hokulic.pdf"
+								download
+								size="sm"
+								variant="outline-secondary"
+							>
+								{t.cv.download}
+							</Button>
 						</div>
 					</div>
 				</Col>

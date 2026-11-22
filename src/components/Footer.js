@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import Container from "react-bootstrap/Container";
 import { useLanguage } from "../context/LanguageContext";
 
@@ -10,13 +11,16 @@ const Footer = () => {
 				<span>
 					© {new Date().getFullYear()} Adel Hokulic · {t.footer.builtWith}
 				</span>
-				<a
-					href="https://github.com/adelhokulic"
-					target="_blank"
-					rel="noreferrer"
-				>
-					github.com/adelhokulic
-				</a>
+				<div className="d-flex gap-3">
+					<Link to="/datenschutz">{t.footer.privacy}</Link>
+					<a
+						href="https://github.com/adelhokulic"
+						target="_blank"
+						rel="noreferrer"
+					>
+						GitHub
+					</a>
+				</div>
 			</Container>
 		</footer>
 	);

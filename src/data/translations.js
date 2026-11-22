@@ -52,6 +52,7 @@ const translations = {
 			code: "Code auf GitHub",
 			demo: "Live-Demo",
 			features: "Funktionen",
+			learned: "Was ich gelernt habe",
 			notFoundTitle: "Projekt nicht gefunden.",
 			notFoundText: "Dieses Projekt existiert nicht oder wurde umbenannt.",
 			backToProjects: "Zurück zu den Projekten",
@@ -76,6 +77,12 @@ const translations = {
 				"Jetzt suche ich meine erste Stelle als Junior Frontend Developer, in einem Team, von dem ich lernen und dem ich etwas zurückgeben kann.",
 			cta: "Lass uns reden",
 			skills: "Skills",
+			languagesTitle: "Sprachen",
+			languages: [
+				{ name: "Bosnisch", level: "Muttersprache" },
+				{ name: "Deutsch", level: "B1" },
+				{ name: "Englisch", level: "B1" },
+			],
 		},
 		contact: {
 			title: "Kontakt",
@@ -105,8 +112,47 @@ const translations = {
 			text: "Die Seite, die du suchst, existiert nicht oder wurde verschoben.",
 			backHome: "Zur Startseite",
 		},
+		cv: {
+			title: "Lebenslauf",
+			download: "Lebenslauf herunterladen (PDF)",
+		},
 		footer: {
 			builtWith: "Gebaut mit React und React Bootstrap",
+			privacy: "Datenschutz",
+		},
+		privacy: {
+			title: "Datenschutzerklärung",
+			updated: "Stand: November 2026",
+			sections: [
+				{
+					heading: "Verantwortlicher",
+					text: "Verantwortlich für diese Website ist Adel Hokulic, Berlin, Deutschland. E-Mail: adelhokulic23@gmail.com",
+				},
+				{
+					heading: "Hosting",
+					text: "Diese Website wird bei Vercel Inc. (USA) gehostet. Beim Aufruf der Seite verarbeitet Vercel technisch notwendige Daten wie IP-Adresse, Datum und Uhrzeit sowie den aufgerufenen Pfad in Server-Logfiles, um die Website auszuliefern und abzusichern (Art. 6 Abs. 1 lit. f DSGVO).",
+				},
+				{
+					heading: "Lokale Speicherung",
+					text: "Die gewählte Sprache und das Farbschema werden ausschließlich im localStorage deines Browsers gespeichert. Es werden keine Cookies, kein Tracking und keine Analyse-Tools verwendet. Du kannst die Daten jederzeit in den Einstellungen deines Browsers löschen.",
+				},
+				{
+					heading: "GitHub API",
+					text: "Auf der Projektseite werden meine neuesten Repositories direkt aus der öffentlichen GitHub API geladen. Dabei stellt dein Browser eine Verbindung zu Servern der GitHub Inc. (USA) her, wodurch deine IP-Adresse an GitHub übertragen wird.",
+				},
+				{
+					heading: "Kontaktformular",
+					text: "Die Eingaben im Kontaktformular werden nur in deinem Browser geprüft. Sie werden derzeit weder übertragen noch gespeichert.",
+				},
+				{
+					heading: "Schriftarten",
+					text: "Die Schriftart wird lokal von dieser Website geladen. Es besteht keine Verbindung zu Servern von Google.",
+				},
+				{
+					heading: "Deine Rechte",
+					text: "Du hast das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung deiner Daten sowie das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren.",
+				},
+			],
 		},
 	},
 
@@ -163,6 +209,7 @@ const translations = {
 			code: "Code on GitHub",
 			demo: "Live demo",
 			features: "Features",
+			learned: "What I learned",
 			notFoundTitle: "Project not found.",
 			notFoundText: "This project does not exist or has been renamed.",
 			backToProjects: "Back to projects",
@@ -187,6 +234,12 @@ const translations = {
 				"Now I'm looking for my first role as a Junior Frontend Developer, in a team I can learn from and give something back to.",
 			cta: "Let's talk",
 			skills: "Skills",
+			languagesTitle: "Languages",
+			languages: [
+				{ name: "Bosnian", level: "Native" },
+				{ name: "German", level: "B1" },
+				{ name: "English", level: "B1" },
+			],
 		},
 		contact: {
 			title: "Contact",
@@ -216,8 +269,47 @@ const translations = {
 			text: "The page you are looking for does not exist or has been moved.",
 			backHome: "Back to home",
 		},
+		cv: {
+			title: "CV",
+			download: "Download CV (PDF, German)",
+		},
 		footer: {
 			builtWith: "Built with React and React Bootstrap",
+			privacy: "Privacy",
+		},
+		privacy: {
+			title: "Privacy Policy",
+			updated: "Last updated: November 2026",
+			sections: [
+				{
+					heading: "Controller",
+					text: "This website is run by Adel Hokulic, Berlin, Germany. Email: adelhokulic23@gmail.com",
+				},
+				{
+					heading: "Hosting",
+					text: "This website is hosted by Vercel Inc. (USA). When you open the site, Vercel processes technically necessary data such as your IP address, date and time and the requested path in server log files to deliver and secure the website (Art. 6(1)(f) GDPR).",
+				},
+				{
+					heading: "Local storage",
+					text: "Your chosen language and color theme are stored only in your browser's localStorage. No cookies, tracking or analytics tools are used. You can delete this data at any time in your browser settings.",
+				},
+				{
+					heading: "GitHub API",
+					text: "The projects page loads my latest repositories directly from the public GitHub API. Your browser connects to servers of GitHub Inc. (USA), which transfers your IP address to GitHub.",
+				},
+				{
+					heading: "Contact form",
+					text: "The contact form is only validated in your browser. Your input is currently neither transmitted nor stored.",
+				},
+				{
+					heading: "Fonts",
+					text: "The font is loaded locally from this website. There is no connection to Google servers.",
+				},
+				{
+					heading: "Your rights",
+					text: "You have the right to access, correct, delete and restrict the processing of your data, and the right to lodge a complaint with a data protection supervisory authority.",
+				},
+			],
 		},
 	},
 };

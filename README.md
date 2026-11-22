@@ -17,8 +17,10 @@ Built as a project in the ITMentorstva frontend mentorship program.
 **Pages**
 - **Home** – a bento grid with the introduction, an "open to work" status, location, tech stack, what I'm currently learning, the number of projects, featured projects and a contact call to action
 - **Projects** – all projects with a technology filter
-- **Project details** – description, key features, technologies and links to the code and the live demo (`/projects/:slug`)
-- **About** – a short story and a list of skills
+- **Project details** – description, key features, "what I learned", technologies and links to the code and the live demo (`/projects/:slug`)
+- **About** – a short story, a list of skills and the languages I speak
+- **Privacy policy** – `/datenschutz`, in German and English, linked in the footer
+- **CV download** – my Lebenslauf as a one-page PDF (`public/Lebenslauf-Adel-Hokulic.pdf`), linked on the home, about and contact pages
 - **Contact** – a contact form with validation
 - **404 pages** – a custom page for unknown routes and a separate message for unknown projects, both with a link back
 
@@ -36,6 +38,7 @@ Built as a project in the ITMentorstva frontend mentorship program.
 
 **Dark and light theme**
 - Global theme state through React Context (`ThemeContext` with a `useTheme` hook)
+- On the first visit the theme follows the visitor's system setting (`prefers-color-scheme`)
 - The choice is saved in `localStorage` and restored on the next visit
 - The theme is applied through Bootstrap's color modes (`data-bs-theme` on `<html>`), so every Bootstrap component switches colors automatically
 - A small inline script in `index.html` applies the saved theme before React loads, so there is no white flash on page load
@@ -48,7 +51,7 @@ Built as a project in the ITMentorstva frontend mentorship program.
 
 **Latest GitHub repositories**
 - The projects page loads my most recently updated repositories live from the public GitHub API
-- Forks are filtered out, and loading and error states are handled
+- Only repositories with a description are shown and forks are filtered out, so unfinished exercises don't appear; loading and error states are handled
 - Requests are cancelled with `AbortController` when the component unmounts
 
 **Scroll animations**
@@ -60,7 +63,11 @@ Built as a project in the ITMentorstva frontend mentorship program.
 - Layout built with the React Bootstrap grid (`Container`, `Row`, `Col`), mobile first
 - Collapsible navbar on small screens that closes after navigation
 - Project and repository grids with 1, 2 or 3 columns depending on the screen width
-- Modern details on top of Bootstrap: bento cards, gradient headline, hover effects and a pulsing status badge
+- Modern details on top of Bootstrap: bento cards, gradient headline, pill-shaped gradient buttons, hover effects and a pulsing status badge
+
+**Privacy**
+- The Inter font is self-hosted with `@fontsource/inter`, so no visitor data is sent to Google Fonts (GDPR)
+- No cookies, tracking or analytics
 
 ## Tech Stack
 
@@ -72,7 +79,7 @@ Built as a project in the ITMentorstva frontend mentorship program.
 | Persistence | Browser `localStorage` |
 | Data | Local JSON file, public GitHub REST API with Axios |
 | UI library | React Bootstrap 2 and Bootstrap 5.3 (grid, Navbar, Card, Button, Form, Spinner, Alert, color modes) |
-| Styling | A small custom stylesheet with CSS custom properties on top of Bootstrap, Inter font |
+| Styling | A small custom stylesheet with CSS custom properties on top of Bootstrap, self-hosted Inter font |
 | Tooling | Create React App, ESLint, Prettier, Git |
 | Hosting | Vercel with automatic deployments from GitHub, custom domain with HTTPS |
 
@@ -85,6 +92,7 @@ Built as a project in the ITMentorstva frontend mentorship program.
 | `/projects/:slug` | Details of one project |
 | `/about` | About me |
 | `/contact` | Contact form |
+| `/datenschutz` | Privacy policy |
 | `*` | "Page not found" |
 
 ## Project Structure
@@ -111,6 +119,7 @@ src/
 │   ├── ProjectDetail.js
 │   ├── About.js
 │   ├── Contact.js
+│   ├── Privacy.js
 │   └── NotFound.js
 ├── App.js                 # Providers, layout and routes
 ├── App.css                # Custom styles on top of Bootstrap
@@ -159,6 +168,10 @@ Add an object to [`src/data/projects.json`](src/data/projects.json) and a screen
 		"de": ["Wichtige Funktion eins", "Wichtige Funktion zwei"],
 		"en": ["Key feature one", "Key feature two"]
 	},
+	"learned": {
+		"de": ["Was ich gelernt habe"],
+		"en": ["What I learned"]
+	},
 	"technologies": ["React", "CSS"],
 	"image": "/images/project-name.jpg",
 	"github": "https://github.com/adelhokulic/project-name",
@@ -170,6 +183,7 @@ Add an object to [`src/data/projects.json`](src/data/projects.json) and a screen
 - `slug` becomes the URL: `/projects/project-name`
 - Use the exact spelling of existing technologies (e.g. `Axios`, not `axios`), otherwise the filter shows two buttons
 - Leave `demo` as an empty string `""` if there is no live version yet
+- `learned` is optional; without it the "What I learned" section is not shown
 
 ## Getting Started
 

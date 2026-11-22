@@ -49,6 +49,14 @@ const Home = () => {
 							>
 								{t.home.contactMe}
 							</Button>
+							<Button
+								href="/Lebenslauf-Adel-Hokulic.pdf"
+								download
+								size="lg"
+								variant="outline-secondary"
+							>
+								{t.cv.download}
+							</Button>
 						</div>
 					</div>
 				</Col>

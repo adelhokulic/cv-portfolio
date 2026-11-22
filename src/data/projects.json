@@ -20,6 +20,20 @@
 				"Route parameters are validated before calling the API, with friendly \"not found\" states on every page"
 			]
 		},
+		"learned": {
+			"de": [
+				"Wann Server Components und wann Client Components sinnvoll sind, und wie man serverseitiges JSX als children an eine Client Component übergibt",
+				"Dateibasiertes Routing mit dynamischen Segmenten sowie params und searchParams, die in Next.js 16 Promises sind",
+				"Fetch-Anfragen mit revalidate cachen und Routenparameter prüfen, bevor sie in API-Aufrufen landen",
+				"API-Daten kontrollieren statt ihnen blind zu vertrauen: so habe ich gefunden, dass Tags und Küchen in der API nicht übereinstimmen"
+			],
+			"en": [
+				"When to use Server Components and when Client Components, and how to pass server-rendered JSX into a Client Component as children",
+				"File-based routing with dynamic segments, and reading params and searchParams, which are Promises in Next.js 16",
+				"Caching fetch requests with revalidate and validating route parameters before using them in API calls",
+				"Checking API data instead of trusting it blindly, which is how I found that tags and cuisines don't match in the API"
+			]
+		},
 		"technologies": [
 			"Next.js",
 			"React",
@@ -52,11 +66,25 @@
 				"Validation rules live in their own files instead of the components; total experience is calculated from the job dates"
 			]
 		},
+		"learned": {
+			"de": [
+				"Ein mehrstufiges Formular bauen, bei dem jeder Schritt einzeln validiert wird",
+				"Wiederverwendbare Validierungsregeln schreiben, statt sie in jedem Feld zu wiederholen",
+				"Eine dynamische Liste von Feldern mit useFieldArray verwalten und Datei-Uploads nach Typ und Größe prüfen",
+				"Formulardaten im localStorage speichern und Werte wie die Gesamterfahrung berechnen statt speichern"
+			],
+			"en": [
+				"Building a multi-step form where each step is validated separately",
+				"Writing reusable validation rules instead of repeating them in every field",
+				"Managing a dynamic list of fields with useFieldArray and validating file uploads by type and size",
+				"Saving form data in localStorage and calculating values like total experience instead of storing them"
+			]
+		},
 		"technologies": [
 			"React",
 			"React Hook Form",
 			"localStorage",
-			"CSS"
+			"Bootstrap"
 		],
 		"image": "/images/job-application.jpg",
 		"github": "https://github.com/adelhokulic/job-application",
@@ -84,6 +112,20 @@
 				"Totals, discount and shipping are calculated from the cart instead of being stored twice"
 			]
 		},
+		"learned": {
+			"de": [
+				"Prop Drilling mit createContext, einem Provider und eigenen Hooks lösen",
+				"Zustandsänderungen als Reducer-Aktionen modellieren und verschachtelten State unveränderlich aktualisieren",
+				"Mehrere Contexts in einer App kombinieren und State über useEffect mit dem localStorage synchronisieren",
+				"Lade-, Fehler- und „Nicht gefunden“-Zustände für asynchrone Daten sauber abbilden"
+			],
+			"en": [
+				"Solving prop drilling with createContext, a Provider and custom hooks",
+				"Modelling state changes as reducer actions and updating nested state immutably",
+				"Combining multiple contexts in one app and syncing state with localStorage through useEffect",
+				"Handling loading, error and \"not found\" states for async data"
+			]
+		},
 		"technologies": [
 			"React",
 			"React Router",
@@ -91,7 +133,7 @@
 			"Axios",
 			"REST API",
 			"localStorage",
-			"CSS"
+			"Bootstrap"
 		],
 		"image": "/images/web-shop.jpg",
 		"github": "https://github.com/adelhokulic/web-shop",
@@ -117,6 +159,20 @@
 				"Detail pages for books (cover, description, subjects) and authors (biography, works)",
 				"Browse subjects through shareable URLs",
 				"Thoughtful states: loading indicator, error messages, empty results and fallbacks for missing covers"
+			]
+		},
+		"learned": {
+			"de": [
+				"Mit einer echten öffentlichen API arbeiten, deren Endpunkte unterschiedliche Datenformen liefern",
+				"API-Antworten in einer eigenen Datei auf eine einheitliche Form bringen, damit dieselben Komponenten alle Daten anzeigen",
+				"Suche, Filter und Seitennavigation mit Axios und async/await umsetzen",
+				"Fehlende Daten abfangen: Ersatz für fehlende Cover, Beschreibungen und Autoren"
+			],
+			"en": [
+				"Working with a real public API whose endpoints return different data shapes",
+				"Mapping API responses into one consistent shape in a separate file, so the same components can display any data",
+				"Implementing search, filters and pagination with Axios and async/await",
+				"Handling missing data with fallbacks for missing covers, descriptions and authors"
 			]
 		},
 		"technologies": [
@@ -152,11 +208,25 @@
 				"Album pages with a tracklist and an automatically calculated total running time, artist pages with a discography"
 			]
 		},
+		"learned": {
+			"de": [
+				"Suche und Genre-Filter in einer Funktion kombinieren, damit jede Änderung das andere Kriterium berücksichtigt",
+				"Ohne Mutation sortieren: auf einer Kopie der gefilterten Liste",
+				"Geteilten State (Favoriten) an mehrere Seiten weitergeben und im localStorage speichern",
+				"Werte berechnen statt speichern, zum Beispiel die Gesamtspielzeit aus mm:ss-Strings"
+			],
+			"en": [
+				"Combining search and genre filter in one function, so each change respects the other criterion",
+				"Sorting without mutation, on a copy of the filtered list",
+				"Sharing state (favorites) between several pages and saving it in localStorage",
+				"Calculating values instead of storing them, for example the total running time from mm:ss strings"
+			]
+		},
 		"technologies": [
 			"React",
 			"React Router",
 			"localStorage",
-			"CSS"
+			"Bootstrap"
 		],
 		"image": "/images/music-catalog.jpg",
 		"github": "https://github.com/adelhokulic/music-catalog",
@@ -184,9 +254,23 @@
 				"Only two values in state, all totals are calculated from them and can never get out of sync"
 			]
 		},
+		"learned": {
+			"de": [
+				"Den State klein halten: nur Ziel und Mahlzeiten, alles andere wird daraus berechnet",
+				"Kontrollierte Formularfelder mit Validierung und klaren Fehlermeldungen",
+				"Unveränderliche Updates mit Spread zum Hinzufügen und filter zum Löschen",
+				"Daten über Callback-Props von Kind- an Elternkomponenten weitergeben"
+			],
+			"en": [
+				"Keeping state small: only the goal and the meals, everything else is calculated from them",
+				"Controlled form inputs with validation and clear error messages",
+				"Immutable updates with spread to add items and filter to remove them",
+				"Passing data from child to parent components through callback props"
+			]
+		},
 		"technologies": [
 			"React",
-			"CSS"
+			"Bootstrap"
 		],
 		"image": "/images/brojac-kalorija.jpg",
 		"github": "https://github.com/adelhokulic/calorie-counter",
