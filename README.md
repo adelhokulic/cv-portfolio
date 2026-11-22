@@ -47,7 +47,11 @@ Built as a project in the ITMentorstva frontend mentorship program.
 - Controlled inputs for name, email and message
 - Validation through React state, shown with React Bootstrap's `isInvalid` and `Form.Control.Feedback` under each field
 - Whitespace-only input is rejected (`trim`)
-- After a successful submit, the form is replaced with a personal thank-you message (no data is actually sent)
+- Messages are sent to my inbox through a serverless function ([`api/contact.js`](api/contact.js)) on Vercel and the Resend email API
+- The function validates the input again on the server, and the API key stays in a server-only environment variable
+- A hidden honeypot field filters out simple spam bots
+- While sending, the button shows "Sending…" and is disabled; on failure an error message with my email address is shown
+- After a successful submit, the form is replaced with a personal thank-you message
 
 **Latest GitHub repositories**
 - The projects page loads my most recently updated repositories live from the public GitHub API
@@ -125,6 +129,8 @@ src/
 ├── App.css                # Custom styles on top of Bootstrap
 ├── index.css              # Theme colors and Bootstrap overrides
 └── index.js               # Entry point, imports Bootstrap CSS
+api/
+└── contact.js             # Serverless function that sends contact form messages by email
 public/
 └── images/                # Project screenshots
 ```
@@ -210,7 +216,8 @@ The site is hosted on [Vercel](https://vercel.com) under the custom domain [adel
 - Every push to `main` automatically triggers a new build and deployment
 - Vercel builds with `CI=true`, so ESLint warnings fail the build. The code is kept warning-free.
 - The domain points to Vercel through an A record (apex) and a CNAME record (`www`, redirected to the apex domain). Vercel issues the SSL certificate automatically.
-- A rewrite rule in `vercel.json` sends every route to `index.html`, so opening a subpage directly (e.g. `/projects/web-shop`) or refreshing it does not return a 404
+- The contact form needs the environment variable `RESEND_API_KEY` (Project Settings → Environment Variables)
+- A rewrite rule in `vercel.json` sends every route except `/api/*` to `index.html`, so opening a subpage directly (e.g. `/projects/web-shop`) or refreshing it does not return a 404
 
 ## What I Learned
 

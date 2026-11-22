@@ -3,17 +3,25 @@ import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
 import Form from "react-bootstrap/Form";
 import Button from "react-bootstrap/Button";
+import Alert from "react-bootstrap/Alert";
 import { useLanguage } from "../context/LanguageContext";
 
 const Contact = () => {
 	const { t } = useLanguage();
-	const [form, setForm] = useState({ name: "", email: "", message: "" });
+	const [form, setForm] = useState({
+		name: "",
+		email: "",
+		message: "",
+		website: "",
+	});
 	const [isFormSent, setIsFormSent] = useState(false);
+	const [isSending, setIsSending] = useState(false);
+	const [sendError, setSendError] = useState(false);
 	const [nameError, setNameError] = useState("");
 	const [emailError, setEmailError] = useState("");
 	const [messageError, setMessageError] = useState("");
 
-	const handleSubmit = (e) => {
+	const handleSubmit = async (e) => {
 		e.preventDefault();
 		let isValid = true;
 
@@ -33,8 +41,22 @@ const Contact = () => {
 			isValid = false;
 		} else setMessageError("");
 
-		if (isValid) {
+		if (!isValid) return;
+
+		setIsSending(true);
+		setSendError(false);
+		try {
+			const response = await fetch("/api/contact", {
+				method: "POST",
+				headers: { "Content-Type": "application/json" },
+				body: JSON.stringify(form),
+			});
+			if (!response.ok) throw new Error();
 			setIsFormSent(true);
+		} catch (error) {
+			setSendError(true);
+		} finally {
+			setIsSending(false);
 		}
 	};
 	return (
@@ -164,9 +186,33 @@ const Contact = () => {
 									)}
 								</Form.Group>
 
+								<input
+									type="text"
+									name="website"
+									className="honeypot"
+									tabIndex={-1}
+									autoComplete="off"
+									aria-hidden="true"
+									value={form.website}
+									onChange={(e) =>
+										setForm({ ...form, website: e.target.value })
+									}
+								/>
+
+								{sendError && (
+									<Alert variant="danger" className="mb-4">
+										{t.contact.sendError}
+									</Alert>
+								)}
+
 								<div className="d-grid d-md-block">
-									<Button type="submit" size="lg" className="px-4">
-										{t.contact.submit}
+									<Button
+										type="submit"
+										size="lg"
+										className="px-4"
+										disabled={isSending}
+									>
+										{isSending ? t.contact.sending : t.contact.submit}
 									</Button>
 								</div>
 							</Form>

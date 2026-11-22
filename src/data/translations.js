@@ -99,6 +99,9 @@ const translations = {
 			messageLabel: "Nachricht",
 			messagePlaceholder: "Worum geht es?",
 			submit: "Nachricht senden",
+			sending: "Wird gesendet…",
+			sendError:
+				"Die Nachricht konnte nicht gesendet werden. Bitte versuche es später erneut oder schreib mir direkt an adelhokulic23@gmail.com.",
 			errorName: "Bitte gib deinen Namen ein.",
 			errorEmailEmpty: "Bitte gib deine E-Mail-Adresse ein.",
 			errorEmailInvalid: "Bitte gib eine gültige E-Mail-Adresse ein.",
@@ -142,7 +145,7 @@ const translations = {
 				},
 				{
 					heading: "Kontaktformular",
-					text: "Die Eingaben im Kontaktformular werden nur in deinem Browser geprüft. Sie werden derzeit weder übertragen noch gespeichert.",
+					text: "Wenn du das Kontaktformular absendest, werden Name, E-Mail-Adresse und Nachricht über eine Serverfunktion bei Vercel und den E-Mail-Dienst Resend (USA) an mich per E-Mail übermittelt, damit ich dir antworten kann (Art. 6 Abs. 1 lit. b und f DSGVO). Die Daten werden nicht auf dieser Website gespeichert. Die E-Mail lösche ich, sobald die Anfrage erledigt ist.",
 				},
 				{
 					heading: "Schriftarten",
@@ -256,6 +259,9 @@ const translations = {
 			messageLabel: "Message",
 			messagePlaceholder: "What is it about?",
 			submit: "Send message",
+			sending: "Sending…",
+			sendError:
+				"Your message could not be sent. Please try again later or write to me directly at adelhokulic23@gmail.com.",
 			errorName: "Please enter your name.",
 			errorEmailEmpty: "Please enter your email address.",
 			errorEmailInvalid: "Please enter a valid email address.",
@@ -299,7 +305,7 @@ const translations = {
 				},
 				{
 					heading: "Contact form",
-					text: "The contact form is only validated in your browser. Your input is currently neither transmitted nor stored.",
+					text: "When you submit the contact form, your name, email address and message are sent to me by email through a serverless function on Vercel and the email service Resend (USA), so that I can reply to you (Art. 6(1)(b) and (f) GDPR). The data is not stored on this website. I delete the email once your request has been handled.",
 				},
 				{
 					heading: "Fonts",
