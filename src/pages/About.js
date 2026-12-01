@@ -3,6 +3,7 @@ import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
 import Button from "react-bootstrap/Button";
 import { useLanguage } from "../context/LanguageContext";
+import PageMeta from "../components/PageMeta";
 
 const skills = [
 	"HTML",
@@ -27,6 +28,10 @@ const About = () => {
 
 	return (
 		<section>
+			<PageMeta
+				title={t.meta.about.title}
+				description={t.meta.about.description}
+			/>
 			<h1 className="page-title mb-4">{t.about.title}</h1>
 
 			<Row className="g-4 g-lg-5">

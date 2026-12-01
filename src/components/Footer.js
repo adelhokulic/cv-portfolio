@@ -12,6 +12,7 @@ const Footer = () => {
 					© {new Date().getFullYear()} Adel Hokulic · {t.footer.builtWith}
 				</span>
 				<div className="d-flex gap-3">
+					<Link to="/impressum">{t.footer.impressum}</Link>
 					<Link to="/datenschutz">{t.footer.privacy}</Link>
 					<a
 						href="https://github.com/adelhokulic"

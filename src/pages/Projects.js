@@ -4,6 +4,7 @@ import { useState } from "react";
 import Button from "react-bootstrap/Button";
 import GithubRepos from "../components/GithubRepos";
 import { useLanguage } from "../context/LanguageContext";
+import PageMeta from "../components/PageMeta";
 
 const Projects = () => {
 	const { t } = useLanguage();
@@ -26,6 +27,10 @@ const Projects = () => {
 
 	return (
 		<section>
+			<PageMeta
+				title={t.meta.projects.title}
+				description={t.meta.projects.description}
+			/>
 			<header className="mb-4">
 				<h1 className="page-title mb-2">{t.projects.title}</h1>
 				<p className="lead-muted mb-0">{t.projects.intro}</p>

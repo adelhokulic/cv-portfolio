@@ -6,6 +6,7 @@ import projects from "../data/projects.json";
 import ProjectList from "../components/ProjectList";
 import Reveal from "../components/Reveal";
 import { useLanguage } from "../context/LanguageContext";
+import PageMeta from "../components/PageMeta";
 
 const stack = [
 	"React",
@@ -24,6 +25,11 @@ const Home = () => {
 
 	return (
 		<>
+			<PageMeta
+				title={t.meta.home.title}
+				description={t.meta.home.description}
+				isHome
+			/>
 			<Row className="g-3 g-lg-4">
 				<Col lg={8}>
 					<div className="bento-card bento-card--hero d-flex flex-column justify-content-center">

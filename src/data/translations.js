@@ -115,6 +115,40 @@ const translations = {
 			text: "Die Seite, die du suchst, existiert nicht oder wurde verschoben.",
 			backHome: "Zur Startseite",
 		},
+		meta: {
+			home: {
+				title: "Adel Hokulic – Junior Frontend Developer in Berlin",
+				description:
+					"Junior Frontend Developer in Berlin mit Fokus auf React, TypeScript und Next.js. Projekte mit Live-Demo, Lebenslauf und Kontakt.",
+			},
+			projects: {
+				title: "Projekte",
+				description:
+					"Meine Projekte mit React, Next.js und TypeScript, mit Live-Demo und Quellcode auf GitHub.",
+			},
+			about: {
+				title: "Über mich",
+				description:
+					"Wer ich bin, wie ich zum Frontend gekommen bin, meine Skills und Sprachen.",
+			},
+			contact: {
+				title: "Kontakt",
+				description:
+					"Schreib mir für eine Stelle, ein Projekt oder eine Frage. Lebenslauf als PDF zum Herunterladen.",
+			},
+			privacy: {
+				title: "Datenschutz",
+				description: "Datenschutzerklärung für adelhokulic.de.",
+			},
+			impressum: {
+				title: "Impressum",
+				description: "Impressum und Kontaktangaben für adelhokulic.de.",
+			},
+			notFound: {
+				title: "Seite nicht gefunden",
+				description: "Diese Seite existiert nicht.",
+			},
+		},
 		cv: {
 			title: "Lebenslauf",
 			download: "Lebenslauf herunterladen (PDF)",
@@ -122,6 +156,24 @@ const translations = {
 		footer: {
 			builtWith: "Gebaut mit React und React Bootstrap",
 			privacy: "Datenschutz",
+			impressum: "Impressum",
+		},
+		impressum: {
+			title: "Impressum",
+			sections: [
+				{
+					heading: "Angaben gemäß § 5 DDG",
+					text: "Adel Hokulic, Adamstr. 17, 13595 Berlin, Deutschland",
+				},
+				{
+					heading: "Kontakt",
+					text: "E-Mail: adelhokulic23@gmail.com",
+				},
+				{
+					heading: "Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV",
+					text: "Adel Hokulic, Anschrift wie oben",
+				},
+			],
 		},
 		privacy: {
 			title: "Datenschutzerklärung",
@@ -129,7 +181,7 @@ const translations = {
 			sections: [
 				{
 					heading: "Verantwortlicher",
-					text: "Verantwortlich für diese Website ist Adel Hokulic, Berlin, Deutschland. E-Mail: adelhokulic23@gmail.com",
+					text: "Verantwortlich für diese Website ist Adel Hokulic, Adamstr. 17, 13595 Berlin, Deutschland. E-Mail: adelhokulic23@gmail.com",
 				},
 				{
 					heading: "Hosting",
@@ -275,6 +327,40 @@ const translations = {
 			text: "The page you are looking for does not exist or has been moved.",
 			backHome: "Back to home",
 		},
+		meta: {
+			home: {
+				title: "Adel Hokulic – Junior Frontend Developer in Berlin",
+				description:
+					"Junior Frontend Developer in Berlin focused on React, TypeScript and Next.js. Projects with live demos, CV and contact.",
+			},
+			projects: {
+				title: "Projects",
+				description:
+					"My projects built with React, Next.js and TypeScript, with live demos and source code on GitHub.",
+			},
+			about: {
+				title: "About me",
+				description:
+					"Who I am, how I got into frontend development, my skills and languages.",
+			},
+			contact: {
+				title: "Contact",
+				description:
+					"Write to me about a job, a project or a question. CV available as a PDF download.",
+			},
+			privacy: {
+				title: "Privacy",
+				description: "Privacy policy for adelhokulic.de.",
+			},
+			impressum: {
+				title: "Legal Notice",
+				description: "Legal notice and contact details for adelhokulic.de.",
+			},
+			notFound: {
+				title: "Page not found",
+				description: "This page does not exist.",
+			},
+		},
 		cv: {
 			title: "CV",
 			download: "Download CV (PDF, German)",
@@ -282,6 +368,24 @@ const translations = {
 		footer: {
 			builtWith: "Built with React and React Bootstrap",
 			privacy: "Privacy",
+			impressum: "Legal Notice",
+		},
+		impressum: {
+			title: "Legal Notice",
+			sections: [
+				{
+					heading: "Information according to § 5 DDG",
+					text: "Adel Hokulic, Adamstr. 17, 13595 Berlin, Germany",
+				},
+				{
+					heading: "Contact",
+					text: "Email: adelhokulic23@gmail.com",
+				},
+				{
+					heading: "Responsible for content according to § 18 (2) MStV",
+					text: "Adel Hokulic, address as above",
+				},
+			],
 		},
 		privacy: {
 			title: "Privacy Policy",
@@ -289,7 +393,7 @@ const translations = {
 			sections: [
 				{
 					heading: "Controller",
-					text: "This website is run by Adel Hokulic, Berlin, Germany. Email: adelhokulic23@gmail.com",
+					text: "This website is run by Adel Hokulic, Adamstr. 17, 13595 Berlin, Germany. Email: adelhokulic23@gmail.com",
 				},
 				{
 					heading: "Hosting",

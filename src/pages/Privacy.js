@@ -1,12 +1,17 @@
 import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
 import { useLanguage } from "../context/LanguageContext";
+import PageMeta from "../components/PageMeta";
 
 const Privacy = () => {
 	const { t } = useLanguage();
 
 	return (
 		<Row className="justify-content-center">
+			<PageMeta
+				title={t.meta.privacy.title}
+				description={t.meta.privacy.description}
+			/>
 			<Col lg={9} xl={8}>
 				<h1 className="page-title mb-2">{t.privacy.title}</h1>
 				<p className="text-body-secondary mb-5">{t.privacy.updated}</p>

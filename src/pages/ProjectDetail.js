@@ -5,6 +5,7 @@ import Button from "react-bootstrap/Button";
 import projects from "../data/projects.json";
 import Reveal from "../components/Reveal";
 import { useLanguage } from "../context/LanguageContext";
+import PageMeta from "../components/PageMeta";
 
 const ProjectDetail = () => {
 	const { slug } = useParams();
@@ -14,6 +15,10 @@ const ProjectDetail = () => {
 	if (!project) {
 		return (
 			<section className="text-center py-5">
+				<PageMeta
+					title={t.meta.notFound.title}
+					description={t.projectDetail.notFoundText}
+				/>
 				<p className="not-found-code mb-3">404</p>
 				<h1 className="h3 fw-bold mb-2">{t.projectDetail.notFoundTitle}</h1>
 				<p className="text-body-secondary mb-4">
@@ -28,6 +33,10 @@ const ProjectDetail = () => {
 
 	return (
 		<Row className="justify-content-center">
+			<PageMeta
+				title={project.title}
+				description={project.description[language]}
+			/>
 			<Col lg={10} xl={9}>
 				<article>
 					<Link

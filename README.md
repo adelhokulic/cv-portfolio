@@ -19,7 +19,8 @@ Built as a project in the ITMentorstva frontend mentorship program.
 - **Projects** – all projects with a technology filter
 - **Project details** – description, key features, "what I learned", technologies and links to the code and the live demo (`/projects/:slug`)
 - **About** – a short story, a list of skills and the languages I speak
-- **Privacy policy** – `/datenschutz`, in German and English, linked in the footer
+- **Privacy policy and legal notice** – `/datenschutz` and `/impressum` (required for websites in Germany), in German and English, linked in the footer
+- **Page titles and descriptions** – every page sets its own `<title>` and `<meta name="description">` with React 19's built-in document metadata (`PageMeta` component), in the selected language
 - **CV download** – my Lebenslauf as a one-page PDF (`public/Lebenslauf-Adel-Hokulic.pdf`), linked on the home, about and contact pages
 - **Contact** – a contact form with validation
 - **404 pages** – a custom page for unknown routes and a separate message for unknown projects, both with a link back
@@ -97,6 +98,7 @@ Built as a project in the ITMentorstva frontend mentorship program.
 | `/about` | About me |
 | `/contact` | Contact form |
 | `/datenschutz` | Privacy policy |
+| `/impressum` | Legal notice |
 | `*` | "Page not found" |
 
 ## Project Structure
@@ -105,7 +107,8 @@ Built as a project in the ITMentorstva frontend mentorship program.
 src/
 ├── components/
 │   ├── Navbar.js          # Navigation, mobile menu, language and theme toggle
-│   ├── Footer.js          # Footer with copyright and GitHub link
+│   ├── Footer.js          # Footer with copyright, legal links and GitHub
+│   ├── PageMeta.js        # Page title and description (React 19 metadata)
 │   ├── ProjectCard.js     # One project as a card
 │   ├── ProjectList.js     # Grid of cards, or an empty state
 │   ├── GithubRepos.js     # Latest repositories from the GitHub API
@@ -124,6 +127,7 @@ src/
 │   ├── About.js
 │   ├── Contact.js
 │   ├── Privacy.js
+│   ├── Impressum.js
 │   └── NotFound.js
 ├── App.js                 # Providers, layout and routes
 ├── App.css                # Custom styles on top of Bootstrap

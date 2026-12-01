@@ -5,6 +5,7 @@ import Form from "react-bootstrap/Form";
 import Button from "react-bootstrap/Button";
 import Alert from "react-bootstrap/Alert";
 import { useLanguage } from "../context/LanguageContext";
+import PageMeta from "../components/PageMeta";
 
 const Contact = () => {
 	const { t } = useLanguage();
@@ -61,6 +62,10 @@ const Contact = () => {
 	};
 	return (
 		<section>
+			<PageMeta
+				title={t.meta.contact.title}
+				description={t.meta.contact.description}
+			/>
 			<header className="mb-4">
 				<h1 className="page-title mb-2">{t.contact.title}</h1>
 				<p className="lead-muted mb-0">{t.contact.intro}</p>
