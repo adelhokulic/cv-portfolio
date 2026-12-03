@@ -7,7 +7,13 @@ module.exports = async (req, res) => {
 		return res.status(405).json({ error: "Method not allowed" });
 	}
 
-	const { name = "", email = "", message = "", website = "" } = req.body || {};
+	const {
+		name = "",
+		email = "",
+		message = "",
+		website = "",
+		token = "",
+	} = req.body || {};
 
 	if (website !== "") {
 		return res.status(200).json({ ok: true });
@@ -29,6 +35,28 @@ module.exports = async (req, res) => {
 	}
 
 	try {
+		if (!token) {
+			return res.status(400).json({ error: "Spam mail is blocked" });
+		}
+		const verifyResponse = await fetch(
+			"https://challenges.cloudflare.com/turnstile/v0/siteverify",
+			{
+				method: "POST",
+				headers: {
+					"Content-Type": "application/json",
+				},
+				body: JSON.stringify({
+					secret: process.env.TURNSTILE_SECRET_KEY,
+					response: token,
+				}),
+			},
+		);
+
+		const responseData = await verifyResponse.json();
+		if (responseData.success !== true) {
+			return res.status(403).json({ error: "Verification failed" });
+		}
+
 		const response = await fetch("https://api.resend.com/emails", {
 			method: "POST",
 			headers: {

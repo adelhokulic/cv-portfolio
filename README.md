@@ -50,6 +50,7 @@ Built as a project in the ITMentorstva frontend mentorship program.
 - Whitespace-only input is rejected (`trim`)
 - Messages are sent to my inbox through a serverless function ([`api/contact.js`](api/contact.js)) on Vercel and the Resend email API
 - The function validates the input again on the server, and the API key stays in a server-only environment variable
+- Spam protection with Cloudflare Turnstile: the browser gets a token, and the serverless function verifies it with Cloudflare before any email is sent (`403` if it fails)
 - A hidden honeypot field filters out simple spam bots
 - While sending, the button shows "Sending…" and is disabled; on failure an error message with my email address is shown
 - After a successful submit, the form is replaced with a personal thank-you message
@@ -220,7 +221,8 @@ The site is hosted on [Vercel](https://vercel.com) under the custom domain [adel
 - Every push to `main` automatically triggers a new build and deployment
 - Vercel builds with `CI=true`, so ESLint warnings fail the build. The code is kept warning-free.
 - The domain points to Vercel through an A record (apex) and a CNAME record (`www`, redirected to the apex domain). Vercel issues the SSL certificate automatically.
-- The contact form needs the environment variable `RESEND_API_KEY` (Project Settings → Environment Variables)
+- The contact form needs the environment variables `RESEND_API_KEY`, `TURNSTILE_SECRET_KEY` (secret) and `REACT_APP_TURNSTILE_SITE_KEY` (public, used in the browser)
+- Emails are sent from `kontakt@adelhokulic.de` (domain verified in Resend)
 - A rewrite rule in `vercel.json` sends every route except `/api/*` to `index.html`, so opening a subpage directly (e.g. `/projects/web-shop`) or refreshing it does not return a 404
 
 ## What I Learned

@@ -200,6 +200,10 @@ const translations = {
 					text: "Wenn du das Kontaktformular absendest, werden Name, E-Mail-Adresse und Nachricht über eine Serverfunktion bei Vercel und den E-Mail-Dienst Resend (USA) an mich per E-Mail übermittelt, damit ich dir antworten kann (Art. 6 Abs. 1 lit. b und f DSGVO). Die Daten werden nicht auf dieser Website gespeichert. Die E-Mail lösche ich, sobald die Anfrage erledigt ist.",
 				},
 				{
+					heading: "Cloudflare Turnstile",
+					text: "Zum Schutz des Kontaktformulars vor Spam nutze ich Cloudflare Turnstile (Cloudflare Inc., USA). Dabei werden technische Daten wie deine IP-Adresse an Cloudflare übermittelt, um zu prüfen, dass das Formular von einem Menschen gesendet wird (Art. 6 Abs. 1 lit. f DSGVO).",
+				},
+				{
 					heading: "Schriftarten",
 					text: "Die Schriftart wird lokal von dieser Website geladen. Es besteht keine Verbindung zu Servern von Google.",
 				},
@@ -410,6 +414,10 @@ const translations = {
 				{
 					heading: "Contact form",
 					text: "When you submit the contact form, your name, email address and message are sent to me by email through a serverless function on Vercel and the email service Resend (USA), so that I can reply to you (Art. 6(1)(b) and (f) GDPR). The data is not stored on this website. I delete the email once your request has been handled.",
+				},
+				{
+					heading: "Cloudflare Turnstile",
+					text: "To protect the contact form from spam, I use Cloudflare Turnstile (Cloudflare Inc., USA). Technical data such as your IP address is sent to Cloudflare to check that the form is submitted by a human (Art. 6(1)(f) GDPR).",
 				},
 				{
 					heading: "Fonts",

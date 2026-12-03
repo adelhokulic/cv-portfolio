@@ -6,6 +6,7 @@ import Button from "react-bootstrap/Button";
 import Alert from "react-bootstrap/Alert";
 import { useLanguage } from "../context/LanguageContext";
 import PageMeta from "../components/PageMeta";
+import { Turnstile } from "@marsidev/react-turnstile";
 
 const Contact = () => {
 	const { t } = useLanguage();
@@ -22,6 +23,7 @@ const Contact = () => {
 	const [emailError, setEmailError] = useState("");
 	const [messageError, setMessageError] = useState("");
 
+	const [turnstileToken, setTurnstileToken] = useState("");
 	const handleSubmit = async (e) => {
 		e.preventDefault();
 		let isValid = true;
@@ -50,7 +52,7 @@ const Contact = () => {
 			const response = await fetch("/api/contact", {
 				method: "POST",
 				headers: { "Content-Type": "application/json" },
-				body: JSON.stringify(form),
+				body: JSON.stringify({ ...form, token: turnstileToken }),
 			});
 			if (!response.ok) throw new Error();
 			setIsFormSent(true);
@@ -60,6 +62,7 @@ const Contact = () => {
 			setIsSending(false);
 		}
 	};
+
 	return (
 		<section>
 			<PageMeta
@@ -80,9 +83,7 @@ const Contact = () => {
 						</div>
 						<div>
 							<p className="bento-label mb-1">E-Mail</p>
-							<a href="mailto:info@adelhokulic.de">
-								info@adelhokulic.de
-							</a>
+							<a href="mailto:info@adelhokulic.de">info@adelhokulic.de</a>
 						</div>
 						<div>
 							<p className="bento-label mb-1">GitHub</p>
@@ -203,7 +204,12 @@ const Contact = () => {
 										setForm({ ...form, website: e.target.value })
 									}
 								/>
-
+								<Turnstile
+									siteKey={process.env.REACT_APP_TURNSTILE_SITE_KEY}
+									onSuccess={(value) => setTurnstileToken(value)}
+									onExpire={() => setTurnstileToken("")}
+									onError={() => setTurnstileToken("")}
+								/>
 								{sendError && (
 									<Alert variant="danger" className="mb-4">
 										{t.contact.sendError}
@@ -215,7 +221,7 @@ const Contact = () => {
 										type="submit"
 										size="lg"
 										className="px-4"
-										disabled={isSending}
+										disabled={isSending || turnstileToken === ""}
 									>
 										{isSending ? t.contact.sending : t.contact.submit}
 									</Button>
