@@ -80,8 +80,8 @@ const Contact = () => {
 						</div>
 						<div>
 							<p className="bento-label mb-1">E-Mail</p>
-							<a href="mailto:adelhokulic23@gmail.com">
-								adelhokulic23@gmail.com
+							<a href="mailto:info@adelhokulic.de">
+								info@adelhokulic.de
 							</a>
 						</div>
 						<div>

@@ -36,7 +36,7 @@ module.exports = async (req, res) => {
 				"Content-Type": "application/json",
 			},
 			body: JSON.stringify({
-				from: "Portfolio <onboarding@resend.dev>",
+				from: "Portfolio <kontakt@adelhokulic.de>",
 				to: TO_EMAIL,
 				reply_to: cleanEmail,
 				subject: `Neue Nachricht von ${cleanName} (adelhokulic.de)`,

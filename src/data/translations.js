@@ -101,7 +101,7 @@ const translations = {
 			submit: "Nachricht senden",
 			sending: "Wird gesendet…",
 			sendError:
-				"Die Nachricht konnte nicht gesendet werden. Bitte versuche es später erneut oder schreib mir direkt an adelhokulic23@gmail.com.",
+				"Die Nachricht konnte nicht gesendet werden. Bitte versuche es später erneut oder schreib mir direkt an info@adelhokulic.de.",
 			errorName: "Bitte gib deinen Namen ein.",
 			errorEmailEmpty: "Bitte gib deine E-Mail-Adresse ein.",
 			errorEmailInvalid: "Bitte gib eine gültige E-Mail-Adresse ein.",
@@ -167,7 +167,7 @@ const translations = {
 				},
 				{
 					heading: "Kontakt",
-					text: "E-Mail: adelhokulic23@gmail.com",
+					text: "E-Mail: info@adelhokulic.de",
 				},
 				{
 					heading: "Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV",
@@ -181,7 +181,7 @@ const translations = {
 			sections: [
 				{
 					heading: "Verantwortlicher",
-					text: "Verantwortlich für diese Website ist Adel Hokulic, Adamstr. 17, 13595 Berlin, Deutschland. E-Mail: adelhokulic23@gmail.com",
+					text: "Verantwortlich für diese Website ist Adel Hokulic, Adamstr. 17, 13595 Berlin, Deutschland. E-Mail: info@adelhokulic.de",
 				},
 				{
 					heading: "Hosting",
@@ -313,7 +313,7 @@ const translations = {
 			submit: "Send message",
 			sending: "Sending…",
 			sendError:
-				"Your message could not be sent. Please try again later or write to me directly at adelhokulic23@gmail.com.",
+				"Your message could not be sent. Please try again later or write to me directly at info@adelhokulic.de.",
 			errorName: "Please enter your name.",
 			errorEmailEmpty: "Please enter your email address.",
 			errorEmailInvalid: "Please enter a valid email address.",
@@ -379,7 +379,7 @@ const translations = {
 				},
 				{
 					heading: "Contact",
-					text: "Email: adelhokulic23@gmail.com",
+					text: "Email: info@adelhokulic.de",
 				},
 				{
 					heading: "Responsible for content according to § 18 (2) MStV",
@@ -393,7 +393,7 @@ const translations = {
 			sections: [
 				{
 					heading: "Controller",
-					text: "This website is run by Adel Hokulic, Adamstr. 17, 13595 Berlin, Germany. Email: adelhokulic23@gmail.com",
+					text: "This website is run by Adel Hokulic, Adamstr. 17, 13595 Berlin, Germany. Email: info@adelhokulic.de",
 				},
 				{
 					heading: "Hosting",
