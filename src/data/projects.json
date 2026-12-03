@@ -143,40 +143,42 @@
 		"title": "Job Application",
 		"slug": "job-application",
 		"description": {
-			"de": "Bewerbungsformular in vier Schritten mit React Hook Form. Jedes Feld wird geprüft, eine angefangene Bewerbung bleibt nach einem Neuladen erhalten, und vor dem Absenden gibt es eine Übersicht aller Angaben.",
-			"en": "A four-step job application form built with React Hook Form. Every field is validated, an unfinished application survives a page reload, and a review page shows all data before submitting."
+			"de": "Bewerbungsformular in vier Schritten mit React Hook Form, Zod und React-Bootstrap. Jedes Feld wird geprüft, eine angefangene Bewerbung bleibt nach einem Neuladen erhalten, und nach einer Übersicht aller Angaben wird die Bewerbung samt CV an eine Test-API gesendet.",
+			"en": "A four-step job application form built with React Hook Form, Zod and React-Bootstrap. Every field is validated, an unfinished application survives a page reload, and after a review page the application is sent with the CV file to a test API."
 		},
 		"highlights": {
 			"de": [
 				"Jeder Schritt wird einzeln geprüft, erst dann geht es weiter; Fehler erscheinen beim Verlassen eines Feldes, nicht beim Tippen",
-				"Beliebig viele frühere Jobs mit useFieldArray, inklusive Datumsprüfung „bis“ nach „von“",
-				"CV-Upload nur als PDF bis 2 MB und Anschreiben mit Live-Wortzähler (mindestens 50 Wörter)",
-				"Validierungsregeln in eigenen Dateien statt in den Komponenten; Gesamterfahrung wird aus den Jobdaten berechnet"
+				"Beliebig viele frühere Jobs mit useFieldArray; sich überschneidende Jobs werden zusammengeführt, damit die Gesamterfahrung keine Zeit doppelt zählt",
+				"CV-Upload nur als PDF bis 2 MB, zusammen mit den Formulardaten als FormData gesendet, mit Lade- und Fehlerzustand",
+				"Validierung mit einem Zod-Schema pro Schritt, an einer Stelle statt in den Komponenten; ein Hinweis erscheint, wenn die angegebene Erfahrung nicht zu den Jobdaten passt"
 			],
 			"en": [
 				"Each step is validated on its own before moving on; errors appear when a field loses focus, not while typing",
-				"Any number of previous jobs with useFieldArray, including a check that the end date comes after the start date",
-				"CV upload limited to PDF up to 2 MB and a cover letter with a live word counter (at least 50 words)",
-				"Validation rules live in their own files instead of the components; total experience is calculated from the job dates"
+				"Any number of previous jobs with useFieldArray; overlapping jobs are merged so total experience never counts the same time twice",
+				"CV upload limited to PDF up to 2 MB, sent together with the form data as FormData, with loading and error states",
+				"Validation with a Zod schema per step, kept in one place instead of the components; a warning appears when the entered experience doesn't match the job history"
 			]
 		},
 		"learned": {
 			"de": [
 				"Ein mehrstufiges Formular bauen, bei dem jeder Schritt einzeln validiert wird",
-				"Wiederverwendbare Validierungsregeln schreiben, statt sie in jedem Feld zu wiederholen",
-				"Eine dynamische Liste von Feldern mit useFieldArray verwalten und Datei-Uploads nach Typ und Größe prüfen",
-				"Formulardaten im localStorage speichern und Werte wie die Gesamterfahrung berechnen statt speichern"
+				"Zod-Schemas pro Schritt schreiben, mit zodResolver an React Hook Form anbinden und eine dynamische Liste von Feldern mit useFieldArray verwalten",
+				"Ein Formular mit Datei über FormData und fetch senden, inklusive Lade- und Fehlerzustand",
+				"Überschneidende Zeiträume mit sort und reduce zusammenführen und den localStorage sicher mit try/catch lesen"
 			],
 			"en": [
 				"Building a multi-step form where each step is validated separately",
-				"Writing reusable validation rules instead of repeating them in every field",
-				"Managing a dynamic list of fields with useFieldArray and validating file uploads by type and size",
-				"Saving form data in localStorage and calculating values like total experience instead of storing them"
+				"Writing Zod schemas per step, connecting them to React Hook Form with zodResolver, and managing a dynamic list of fields with useFieldArray",
+				"Sending a form with a file using FormData and fetch, including loading and error states",
+				"Merging overlapping date ranges with sort and reduce, and reading localStorage safely with try/catch"
 			]
 		},
 		"technologies": [
 			"React",
 			"React Hook Form",
+			"Zod",
+			"Fetch API",
 			"localStorage",
 			"Bootstrap"
 		],
