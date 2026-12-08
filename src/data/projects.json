@@ -47,52 +47,6 @@
 		"featured": true
 	},
 	{
-		"title": "Route Snipper",
-		"slug": "route-snipper",
-		"description": {
-			"de": "Full-Stack-Linkverkürzer mit Next.js: eigene REST API, Validierung auf dem Server, Klickzähler und eine Oberfläche mit React Bootstrap. Ich habe hier beide Seiten gebaut, die API und das Frontend, das sie nutzt.",
-			"en": "A full-stack link shortener built with Next.js: its own REST API, server-side validation, click tracking and a React Bootstrap interface. Here I built both sides, the API and the frontend that uses it."
-		},
-		"highlights": {
-			"de": [
-				"Eigene REST API (POST, GET, DELETE) mit Validierung und passenden Statuscodes: 201, 400, 404, 405 und 409",
-				"Zufälliger, eindeutiger Kurzcode oder eigener Code; der Kurzlink zählt jeden Klick und leitet weiter",
-				"Dashboard mit allen Links, Live-Suche mit Debounce (400 ms) und Löschen",
-				"API mit einer Postman-Collection getestet: 15 Anfragen, jede prüft ihren Statuscode"
-			],
-			"en": [
-				"Own REST API (POST, GET, DELETE) with validation and the right status codes: 201, 400, 404, 405 and 409",
-				"Random unique short code or a custom code; the short link counts every click and redirects",
-				"Dashboard with all links, debounced live search (400 ms) and delete",
-				"API tested with a Postman collection: 15 requests, each one checks its status code"
-			]
-		},
-		"learned": {
-			"de": [
-				"REST-API-Routen in Next.js entwerfen und Anfragen auf dem Server prüfen, bevor Daten geändert werden",
-				"Alle API-Aufrufe in einer Service-Schicht bündeln, die Serverfehler in JavaScript-Fehler umwandelt",
-				"Bewusst zwischen Server und Client Components wählen: die Weiterleitung läuft komplett auf dem Server",
-				"Warum eine JSON-Datei auf Vercel nicht als Datenbank funktioniert (schreibgeschütztes, nicht geteiltes Dateisystem), und wie die Datenschicht so getrennt ist, dass nur eine Datei für eine echte Datenbank geändert werden muss"
-			],
-			"en": [
-				"Designing REST API routes in Next.js and validating requests on the server before changing any data",
-				"Keeping every API call in one service layer that turns server errors into JavaScript errors",
-				"Choosing between server and client components on purpose: the redirect runs entirely on the server",
-				"Why a JSON file does not work as a database on Vercel (read-only, non-shared file system), and keeping the data layer separate so that only one file has to change for a real database"
-			]
-		},
-		"technologies": [
-			"Next.js",
-			"React",
-			"REST API",
-			"Bootstrap"
-		],
-		"image": "/images/route-snipper.jpg",
-		"github": "https://github.com/adelhokulic/route-snipper",
-		"demo": "https://route-snipper.vercel.app",
-		"featured": false
-	},
-	{
 		"title": "GymRat",
 		"slug": "gymrat",
 		"description": {
@@ -139,6 +93,53 @@
 		"github": "https://github.com/adelhokulic/gymrat",
 		"demo": "https://gymrat-seven.vercel.app",
 		"featured": true
+	},
+	{
+		"title": "Route Snipper",
+		"slug": "route-snipper",
+		"description": {
+			"de": "Full-Stack-Linkverkürzer mit Next.js: eigene REST API, Validierung auf dem Server, Klickzähler und eine Cloud-Firestore-Datenbank. Ich habe hier beide Seiten gebaut, die API und das Frontend, das sie nutzt.",
+			"en": "A full-stack link shortener built with Next.js: its own REST API, server-side validation, click tracking and a Cloud Firestore database. Here I built both sides, the API and the frontend that uses it."
+		},
+		"highlights": {
+			"de": [
+				"Eigene REST API (POST, GET, DELETE) mit Validierung und passenden Statuscodes: 201, 400, 404, 405 und 409",
+				"Zufälliger, eindeutiger Kurzcode oder eigener Code als Firestore-Dokument-ID; der Kurzlink zählt jeden Klick sicher mit increment(1) und leitet weiter",
+				"Dashboard mit allen Links, Live-Suche mit Debounce (400 ms) und Löschen",
+				"API mit einer Postman-Collection getestet: 15 Anfragen, jede prüft ihren Statuscode"
+			],
+			"en": [
+				"Own REST API (POST, GET, DELETE) with validation and the right status codes: 201, 400, 404, 405 and 409",
+				"Random unique short code or a custom code as the Firestore document ID; the short link counts every click safely with increment(1) and redirects",
+				"Dashboard with all links, debounced live search (400 ms) and delete",
+				"API tested with a Postman collection: 15 requests, each one checks its status code"
+			]
+		},
+		"learned": {
+			"de": [
+				"REST-API-Routen in Next.js entwerfen und Anfragen auf dem Server prüfen, bevor Daten geändert werden",
+				"Alle API-Aufrufe in einer Service-Schicht bündeln, die Serverfehler in JavaScript-Fehler umwandelt",
+				"Bewusst zwischen Server und Client Components wählen: die Weiterleitung läuft komplett auf dem Server",
+				"Eine Datenschicht so trennen, dass der Wechsel von einer JSON-Datei zu Cloud Firestore nur die Datenbank-Funktionen betrifft, und warum Dateien auf Vercel nicht als Datenbank funktionieren"
+			],
+			"en": [
+				"Designing REST API routes in Next.js and validating requests on the server before changing any data",
+				"Keeping every API call in one service layer that turns server errors into JavaScript errors",
+				"Choosing between server and client components on purpose: the redirect runs entirely on the server",
+				"Keeping the data layer separate, so moving from a JSON file to Cloud Firestore only touched the database functions, and why files don't work as a database on Vercel"
+			]
+		},
+		"technologies": [
+			"Next.js",
+			"React",
+			"REST API",
+			"Firebase",
+			"Bootstrap"
+		],
+		"image": "/images/route-snipper.jpg",
+		"github": "https://github.com/adelhokulic/route-snipper",
+		"demo": "https://route-snipper.vercel.app",
+		"featured": false
 	},
 	{
 		"title": "RecipeHub",
