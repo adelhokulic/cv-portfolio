@@ -1,5 +1,52 @@
 [
 	{
+		"title": "BookSwap",
+		"slug": "book-swap",
+		"description": {
+			"de": "Full-Stack-Plattform zum Bücher-Tauschen mit Next.js und Firebase. Nutzer bieten ihre Bücher an, durchsuchen die Bücher anderer Leser und schlagen einen Tausch vor; nach einem angenommenen Tausch können sie chatten und sich gegenseitig bewerten.",
+			"en": "A full-stack book swapping platform built with Next.js and Firebase. Users offer their books, browse books from other readers and propose a swap; after an accepted swap they can chat and rate each other."
+		},
+		"highlights": {
+			"de": [
+				"Login und Registrierung mit Firebase Authentication, geschützte Seiten über einen AuthGuard und Nutzerprofile in Firestore",
+				"Bücher als vollständiges CRUD in Cloud Firestore, Suche mit Debounce und Filter nach Genre und Stadt",
+				"Tausch annehmen in einem einzigen Firestore-Batch: Anfrage, beide Bücher und alle anderen offenen Anfragen werden zusammen aktualisiert",
+				"Echtzeit-Chat mit onSnapshot, Bewertungen mit 1 bis 5 Sternen und eigene Firestore Security Rules, die die Daten in der Datenbank schützen"
+			],
+			"en": [
+				"Login and registration with Firebase Authentication, protected pages with an AuthGuard and user profiles in Firestore",
+				"Books as full CRUD in Cloud Firestore, debounced search and filters by genre and city",
+				"Accepting a swap in one Firestore batch: the request, both books and all other pending requests are updated together",
+				"Real-time chat with onSnapshot, 1 to 5 star ratings and my own Firestore security rules that protect the data in the database"
+			]
+		},
+		"learned": {
+			"de": [
+				"Ein Firestore-Datenmodell mit mehreren verbundenen Collections und einer Subcollection für Nachrichten planen",
+				"Mehrere Dokumente mit writeBatch aktualisieren, damit zusammengehörige Änderungen gemeinsam gelingen oder scheitern",
+				"Firestore Security Rules schreiben: resource.data (vorher) und request.resource.data (nachher), nur bestimmte Felder ändern lassen, und warum Regeln keine Filter sind",
+				"Seiten in Server Components zum Laden und Client Components für den eingeloggten Nutzer aufteilen, und eine Race Condition zwischen AuthGuard und Registrierung finden"
+			],
+			"en": [
+				"Planning a Firestore data model with several related collections and a subcollection for messages",
+				"Updating several documents with writeBatch, so related changes succeed or fail together",
+				"Writing Firestore security rules: resource.data (before) and request.resource.data (after), allowing only certain fields to change, and why rules are not filters",
+				"Splitting pages into server components that load data and client components for the logged-in user, and finding a race condition between the AuthGuard and sign-up"
+			]
+		},
+		"technologies": [
+			"Next.js",
+			"React",
+			"Firebase",
+			"React Hook Form",
+			"Bootstrap"
+		],
+		"image": "/images/book-swap.jpg",
+		"github": "https://github.com/adelhokulic/book-swap",
+		"demo": "https://book-swap-taupe.vercel.app",
+		"featured": true
+	},
+	{
 		"title": "Route Snipper",
 		"slug": "route-snipper",
 		"description": {
@@ -137,7 +184,7 @@
 		"image": "/images/recipe-hub.jpg",
 		"github": "https://github.com/adelhokulic/recipe-hub",
 		"demo": "https://recipe-hub-rho-three.vercel.app",
-		"featured": true
+		"featured": false
 	},
 	{
 		"title": "Job Application",
