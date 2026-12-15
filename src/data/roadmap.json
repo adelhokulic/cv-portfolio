@@ -1,0 +1,6 @@
+[
+	{ "name": "MySQL", "status": "done" },
+	{ "name": "MongoDB", "status": "current" },
+	{ "name": "Python", "status": "planned" },
+	{ "name": "Django", "status": "planned" }
+]

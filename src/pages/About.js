@@ -4,6 +4,7 @@ import Col from "react-bootstrap/Col";
 import Button from "react-bootstrap/Button";
 import { useLanguage } from "../context/LanguageContext";
 import PageMeta from "../components/PageMeta";
+import Roadmap from "../components/Roadmap";
 
 const skills = [
 	"HTML",
@@ -18,6 +19,7 @@ const skills = [
 	"useReducer",
 	"Next.js",
 	"Firebase Auth",
+	"MySQL",
 	"REST APIs",
 	"Axios",
 	"Git & GitHub",
@@ -90,6 +92,8 @@ const About = () => {
 					</div>
 				</Col>
 			</Row>
+
+			<Roadmap />
 		</section>
 	);
 };

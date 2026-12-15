@@ -1,6 +1,6 @@
 # Portfolio – Adel Hokulic
 
-My personal portfolio website, built with React and React Bootstrap. It presents who I am, the projects I have built, and a way to get in touch. The site is available in German (default) and English, as I live in Berlin and am looking for my first role as a Junior Frontend Developer in Germany.
+My personal portfolio website, built with React and React Bootstrap. It presents who I am, the projects I have built, and a way to get in touch. The site is available in German (default) and English, as I live in Berlin and am looking for a role as a Frontend Developer in Germany.
 
 **Live site:** [adelhokulic.de](https://adelhokulic.de)
 
@@ -18,7 +18,7 @@ Built as a project in the ITMentorstva frontend mentorship program.
 - **Home** – a bento grid with the introduction, an "open to work" status, location, tech stack, what I'm currently learning, the number of projects, featured projects and a contact call to action
 - **Projects** – all projects with a technology filter
 - **Project details** – description, key features, "what I learned", technologies and links to the code and the live demo (`/projects/:slug`)
-- **About** – a short story, a list of skills and the languages I speak
+- **About** – a short story, a list of skills, the languages I speak and a backend roadmap (completed, current and planned steps from [`src/data/roadmap.json`](src/data/roadmap.json))
 - **Privacy policy and legal notice** – `/datenschutz` and `/impressum` (required for websites in Germany), in German and English, linked in the footer
 - **Page titles and descriptions** – every page sets its own `<title>` and `<meta name="description">` with React 19's built-in document metadata (`PageMeta` component), in the selected language
 - **CV download** – my Lebenslauf as a one-page PDF (`public/Lebenslauf-Adel-Hokulic.pdf`), linked on the home, about and contact pages

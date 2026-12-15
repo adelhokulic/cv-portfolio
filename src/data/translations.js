@@ -11,7 +11,7 @@ const translations = {
 		},
 		home: {
 			greeting: "Hallo, ich bin",
-			role: "Junior Frontend Developer",
+			role: "Frontend Developer",
 			intro:
 				"Ursprünglich aus Bosnien und Herzegowina, heute in Berlin zu Hause. Ich baue schnelle, responsive React-Anwendungen mit sauberem State-Management und echten APIs.",
 			viewProjects: "Projekte ansehen",
@@ -22,21 +22,21 @@ const translations = {
 			aboutText:
 				"Aufgewachsen in Bosnien und Herzegowina, angekommen in Berlin. Ich verbinde gern Design und Logik und lerne jeden Tag dazu, von HTML und CSS bis zu React, Next.js und Firebase.",
 			moreAboutMe: "Mehr über mich →",
-			status: "Offen für Junior-Stellen",
+			status: "Offen für neue Stellen",
 			locationTitle: "Standort",
 			location: "Berlin, Deutschland",
 			origin: "Ursprünglich aus Bosnien und Herzegowina",
 			stackTitle: "Mein Stack",
 			learningTitle: "Aktuell lerne ich",
-			learning: "Firebase Firestore",
+			learning: "MongoDB",
 			learningText:
-				"Datenbanken für komplette Apps mit Login und eigenen Daten.",
+				"Nach MySQL arbeite ich mich jetzt in dokumentenbasierte Datenbanken ein. Als Nächstes: Python und Django.",
 			projectsCount: "Projekte online",
 			reposTitle: "Code auf GitHub",
 			reposText: "Jedes Projekt mit README und Live-Demo.",
 			ctaTitle: "Lass uns sprechen!",
 			ctaText:
-				"Du suchst einen motivierten Junior Frontend Developer in Berlin oder remote? Ich freue mich auf deine Nachricht.",
+				"Du suchst einen motivierten Frontend Developer in Berlin oder remote? Ich freue mich auf deine Nachricht.",
 		},
 		projects: {
 			title: "Projekte",
@@ -74,7 +74,7 @@ const translations = {
 			text1:
 				"Meinen Weg ins Frontend habe ich über das Mentoring-Programm ITMentorstva gefunden, Schritt für Schritt von HTML und CSS bis zu React, Next.js und Firebase. Am Frontend begeistert mich, dass man das Ergebnis sofort sieht: Jede Zeile Code wird zu etwas, das ein Mensch anklicken kann.",
 			text2:
-				"Jetzt suche ich meine erste Stelle als Junior Frontend Developer, in einem Team, von dem ich lernen und dem ich etwas zurückgeben kann.",
+				"Jetzt suche ich eine Stelle als Frontend Developer, in einem Team, von dem ich lernen und dem ich etwas zurückgeben kann.",
 			cta: "Lass uns reden",
 			skills: "Skills",
 			languagesTitle: "Sprachen",
@@ -84,6 +84,16 @@ const translations = {
 				{ name: "Englisch", level: "B1" },
 			],
 		},
+		roadmap: {
+			title: "Mein Weg ins Backend",
+			intro:
+				"Im Frontend bin ich zu Hause. Jetzt baue ich Schritt für Schritt mein Backend-Wissen auf.",
+			status: {
+				done: "Abgeschlossen",
+				current: "Lerne ich gerade",
+				planned: "Geplant",
+			},
+		},
 		contact: {
 			title: "Kontakt",
 			intro:
@@ -91,7 +101,7 @@ const translations = {
 			locationLabel: "Standort",
 			location: "Berlin, Deutschland",
 			availabilityLabel: "Verfügbarkeit",
-			availability: "Offen für Junior-Stellen",
+			availability: "Offen für neue Stellen",
 			nameLabel: "Name",
 			namePlaceholder: "Max Mustermann",
 			emailLabel: "E-Mail",
@@ -117,9 +127,9 @@ const translations = {
 		},
 		meta: {
 			home: {
-				title: "Adel Hokulic – Junior Frontend Developer in Berlin",
+				title: "Adel Hokulic – Frontend Developer in Berlin",
 				description:
-					"Junior Frontend Developer in Berlin mit Fokus auf React, TypeScript und Next.js. Projekte mit Live-Demo, Lebenslauf und Kontakt.",
+					"Frontend Developer in Berlin mit Fokus auf React, TypeScript und Next.js. Projekte mit Live-Demo, Lebenslauf und Kontakt.",
 			},
 			projects: {
 				title: "Projekte",
@@ -227,7 +237,7 @@ const translations = {
 		},
 		home: {
 			greeting: "Hi, I'm",
-			role: "Junior Frontend Developer",
+			role: "Frontend Developer",
 			intro:
 				"Originally from Bosnia and Herzegovina, now at home in Berlin. I build fast, responsive React applications with clean state management and real APIs.",
 			viewProjects: "View projects",
@@ -238,21 +248,21 @@ const translations = {
 			aboutText:
 				"Grew up in Bosnia and Herzegovina, settled in Berlin. I enjoy combining design and logic and learn something new every day, from HTML and CSS to React, Next.js and Firebase.",
 			moreAboutMe: "More about me →",
-			status: "Open to junior roles",
+			status: "Open to new roles",
 			locationTitle: "Location",
 			location: "Berlin, Germany",
 			origin: "Originally from Bosnia and Herzegovina",
 			stackTitle: "My stack",
 			learningTitle: "Currently learning",
-			learning: "Firebase Firestore",
+			learning: "MongoDB",
 			learningText:
-				"Databases for complete apps with login and their own data.",
+				"After MySQL, I'm now getting into document-based databases. Next up: Python and Django.",
 			projectsCount: "projects online",
 			reposTitle: "Code on GitHub",
 			reposText: "Every project with a README and a live demo.",
 			ctaTitle: "Let's talk!",
 			ctaText:
-				"Looking for a motivated Junior Frontend Developer in Berlin or remote? I'm looking forward to your message.",
+				"Looking for a motivated Frontend Developer in Berlin or remote? I'm looking forward to your message.",
 		},
 		projects: {
 			title: "Projects",
@@ -290,7 +300,7 @@ const translations = {
 			text1:
 				"I found my way into frontend development through the ITMentorstva mentorship program, step by step from HTML and CSS to React, Next.js and Firebase. What I love about frontend is that you see the result right away: every line of code becomes something a person can click.",
 			text2:
-				"Now I'm looking for my first role as a Junior Frontend Developer, in a team I can learn from and give something back to.",
+				"Now I'm looking for a role as a Frontend Developer, in a team I can learn from and give something back to.",
 			cta: "Let's talk",
 			skills: "Skills",
 			languagesTitle: "Languages",
@@ -300,6 +310,16 @@ const translations = {
 				{ name: "English", level: "B1" },
 			],
 		},
+		roadmap: {
+			title: "My path into backend",
+			intro:
+				"Frontend is where I feel at home. Now I'm building up my backend knowledge step by step.",
+			status: {
+				done: "Completed",
+				current: "Currently learning",
+				planned: "Planned",
+			},
+		},
 		contact: {
 			title: "Contact",
 			intro:
@@ -307,7 +327,7 @@ const translations = {
 			locationLabel: "Location",
 			location: "Berlin, Germany",
 			availabilityLabel: "Availability",
-			availability: "Open to junior roles",
+			availability: "Open to new roles",
 			nameLabel: "Name",
 			namePlaceholder: "Jane Doe",
 			emailLabel: "Email",
@@ -333,9 +353,9 @@ const translations = {
 		},
 		meta: {
 			home: {
-				title: "Adel Hokulic – Junior Frontend Developer in Berlin",
+				title: "Adel Hokulic – Frontend Developer in Berlin",
 				description:
-					"Junior Frontend Developer in Berlin focused on React, TypeScript and Next.js. Projects with live demos, CV and contact.",
+					"Frontend Developer in Berlin focused on React, TypeScript and Next.js. Projects with live demos, CV and contact.",
 			},
 			projects: {
 				title: "Projects",

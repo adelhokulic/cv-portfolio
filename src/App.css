@@ -554,3 +554,117 @@
 	height: 1px;
 	overflow: hidden;
 }
+
+.roadmap {
+	display: flex;
+	flex-direction: column;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.roadmap__step {
+	position: relative;
+	display: flex;
+	gap: 1rem;
+	padding-bottom: 1.75rem;
+}
+
+.roadmap__step:last-child {
+	padding-bottom: 0;
+}
+
+.roadmap__step:not(:last-child)::before {
+	content: "";
+	position: absolute;
+	top: 2.25rem;
+	bottom: 0;
+	left: calc(1.125rem - 1px);
+	width: 2px;
+	background: var(--bs-border-color);
+}
+
+.roadmap__dot {
+	position: relative;
+	flex-shrink: 0;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 2.25rem;
+	height: 2.25rem;
+	border: 2px solid var(--bs-border-color);
+	border-radius: 50%;
+	background: var(--card-bg);
+	font-size: 0.9rem;
+	font-weight: 700;
+}
+
+.roadmap__name {
+	margin-bottom: 0.15rem;
+	font-size: 1.1rem;
+	font-weight: 700;
+}
+
+.roadmap__status {
+	margin-bottom: 0;
+	color: var(--bs-secondary-color);
+	font-size: 0.85rem;
+}
+
+.roadmap__step--done:not(:last-child)::before {
+	background: var(--brand);
+}
+
+.roadmap__step--done .roadmap__dot {
+	border-color: var(--brand);
+	background: var(--brand);
+	color: #ffffff;
+}
+
+.roadmap__step--current .roadmap__dot {
+	border-color: var(--brand);
+	box-shadow: 0 0 0 5px var(--accent-soft);
+}
+
+.roadmap__step--current .roadmap__dot::after {
+	content: "";
+	width: 0.7rem;
+	height: 0.7rem;
+	border-radius: 50%;
+	background: var(--brand);
+}
+
+.roadmap__step--current .roadmap__status {
+	color: var(--accent-text);
+	font-weight: 600;
+}
+
+.roadmap__step--planned .roadmap__dot {
+	border-style: dashed;
+}
+
+.roadmap__step--planned .roadmap__name {
+	color: var(--bs-secondary-color);
+}
+
+@media (min-width: 768px) {
+	.roadmap {
+		flex-direction: row;
+	}
+
+	.roadmap__step {
+		flex: 1;
+		flex-direction: column;
+		gap: 0.85rem;
+		padding-bottom: 0;
+	}
+
+	.roadmap__step:not(:last-child)::before {
+		top: calc(1.125rem - 1px);
+		right: 0;
+		bottom: auto;
+		left: 2.25rem;
+		width: auto;
+		height: 2px;
+	}
+}
