@@ -112,14 +112,24 @@ const Home = () => {
 						<div className="bento-card">
 							<p className="bento-label">{t.home.reposTitle}</p>
 							<p className="text-body-secondary mb-3">{t.home.reposText}</p>
-							<a
-								href="https://github.com/adelhokulic"
-								target="_blank"
-								rel="noreferrer"
-								className="bento-link"
-							>
-								github.com/adelhokulic →
-							</a>
+							<div className="d-flex flex-column align-items-start gap-2">
+								<a
+									href="https://github.com/adelhokulic"
+									target="_blank"
+									rel="noreferrer"
+									className="bento-link"
+								>
+									github.com/adelhokulic →
+								</a>
+								<a
+									href="https://www.linkedin.com/in/adelhokulic"
+									target="_blank"
+									rel="noreferrer"
+									className="bento-link"
+								>
+									linkedin.com/in/adelhokulic →
+								</a>
+							</div>
 						</div>
 					</Reveal>
 				</Col>

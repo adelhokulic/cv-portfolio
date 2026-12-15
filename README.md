@@ -248,4 +248,5 @@ The site is hosted on [Vercel](https://vercel.com) under the custom domain [adel
 ## Contact
 
 - GitHub: [github.com/adelhokulic](https://github.com/adelhokulic)
+- LinkedIn: [linkedin.com/in/adelhokulic](https://www.linkedin.com/in/adelhokulic)
 - Location: Berlin, Germany

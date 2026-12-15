@@ -32,8 +32,8 @@ const translations = {
 			learningText:
 				"Nach MySQL arbeite ich mich jetzt in dokumentenbasierte Datenbanken ein. Als Nächstes: Python und Django.",
 			projectsCount: "Projekte online",
-			reposTitle: "Code auf GitHub",
-			reposText: "Jedes Projekt mit README und Live-Demo.",
+			reposTitle: "GitHub & LinkedIn",
+			reposText: "Der Code zu jedem Projekt und mein berufliches Profil.",
 			ctaTitle: "Lass uns sprechen!",
 			ctaText:
 				"Du suchst einen motivierten Frontend Developer in Berlin oder remote? Ich freue mich auf deine Nachricht.",
@@ -258,8 +258,8 @@ const translations = {
 			learningText:
 				"After MySQL, I'm now getting into document-based databases. Next up: Python and Django.",
 			projectsCount: "projects online",
-			reposTitle: "Code on GitHub",
-			reposText: "Every project with a README and a live demo.",
+			reposTitle: "GitHub & LinkedIn",
+			reposText: "The code of every project and my professional profile.",
 			ctaTitle: "Let's talk!",
 			ctaText:
 				"Looking for a motivated Frontend Developer in Berlin or remote? I'm looking forward to your message.",

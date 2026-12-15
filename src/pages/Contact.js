@@ -96,6 +96,16 @@ const Contact = () => {
 							</a>
 						</div>
 						<div>
+							<p className="bento-label mb-1">LinkedIn</p>
+							<a
+								href="https://www.linkedin.com/in/adelhokulic"
+								target="_blank"
+								rel="noreferrer"
+							>
+								linkedin.com/in/adelhokulic
+							</a>
+						</div>
+						<div>
 							<p className="bento-label mb-1">{t.contact.availabilityLabel}</p>
 							<span className="status-badge">
 								<span className="status-dot" aria-hidden="true"></span>

@@ -5,9 +5,11 @@ const Roadmap = () => {
 	const { t } = useLanguage();
 
 	return (
-		<section className="bento-card h-auto mt-5">
-			<h2 className="section-title mb-2">{t.roadmap.title}</h2>
-			<p className="text-body-secondary mb-4">{t.roadmap.intro}</p>
+		<section className="bento-card h-auto mt-5 p-md-5">
+			<h2 className="section-title mb-2 text-md-center">{t.roadmap.title}</h2>
+			<p className="text-body-secondary mb-4 mb-md-5 text-md-center">
+				{t.roadmap.intro}
+			</p>
 
 			<ol className="roadmap">
 				{roadmap.map((step) => {
