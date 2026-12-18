@@ -71,9 +71,9 @@ const Home = () => {
 					<div className="bento-card flex-fill">
 						<p className="bento-label">📍 {t.home.locationTitle}</p>
 						<p className="bento-big mb-2">{t.home.location}</p>
-						<p className="text-body-secondary mb-0">{t.home.origin}</p>
+						<p className="text-body-secondary mb-0">{t.home.workMode}</p>
 					</div>
-					<div className="bento-card flex-fill">
+					<div className="bento-card flex-fill d-none d-lg-block">
 						<p className="bento-number mb-2">{projects.length}</p>
 						<p className="fw-semibold mb-2">{t.home.projectsCount}</p>
 						<Link to="/projects" className="bento-link">
@@ -81,7 +81,20 @@ const Home = () => {
 						</Link>
 					</div>
 				</Col>
+			</Row>
 
+			<section className="mt-5 pt-lg-4">
+				<div className="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-4">
+					<h2 className="section-title mb-0">{t.home.featuredTitle}</h2>
+					<Link to="/projects" className="bento-link">
+						{t.home.allProjects}
+					</Link>
+				</div>
+
+				<ProjectList projects={featuredProjects} />
+			</section>
+
+			<Row className="g-3 g-lg-4 mt-5">
 				<Col md={6} lg={4}>
 					<Reveal>
 						<div className="bento-card">
@@ -135,18 +148,7 @@ const Home = () => {
 				</Col>
 			</Row>
 
-			<section className="mt-5 pt-lg-4">
-				<div className="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-4">
-					<h2 className="section-title mb-0">{t.home.featuredTitle}</h2>
-					<Link to="/projects" className="bento-link">
-						{t.home.allProjects}
-					</Link>
-				</div>
-
-				<ProjectList projects={featuredProjects} />
-			</section>
-
-			<Row className="g-3 g-lg-4 mt-5">
+			<Row className="g-3 g-lg-4 mt-0">
 				<Col lg={7}>
 					<Reveal>
 						<div className="bento-card d-flex flex-column justify-content-center">
@@ -162,7 +164,7 @@ const Home = () => {
 					<Reveal delay={100}>
 						<div className="cta-card d-flex flex-column justify-content-center">
 							<h2 className="section-title mb-3">{t.home.ctaTitle}</h2>
-							<p className="mb-4 opacity-75">{t.home.ctaText}</p>
+							<p className="mb-4">{t.home.ctaText}</p>
 							<div>
 								<Button as={Link} to="/contact" variant="light" size="lg">
 									{t.home.contactMe}
