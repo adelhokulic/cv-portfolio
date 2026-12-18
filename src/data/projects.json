@@ -3,8 +3,8 @@
 		"title": "BookSwap",
 		"slug": "book-swap",
 		"description": {
-			"de": "Full-Stack-Plattform zum Bücher-Tauschen mit Next.js und Firebase. Nutzer bieten ihre Bücher an, durchsuchen die Bücher anderer Leser und schlagen einen Tausch vor; nach einem angenommenen Tausch können sie chatten und sich gegenseitig bewerten.",
-			"en": "A full-stack book swapping platform built with Next.js and Firebase. Users offer their books, browse books from other readers and propose a swap; after an accepted swap they can chat and rate each other."
+			"de": "Full-Stack-Plattform zum Tauschen von Büchern mit Next.js und Firebase. Nutzer bieten ihre Bücher an, durchsuchen die Bücher anderer Leser und schlagen einen Tausch vor; nach einem angenommenen Tausch können sie chatten und sich gegenseitig bewerten.",
+			"en": "A full-stack book-swapping platform built with Next.js and Firebase. Users offer their books, browse books from other readers and propose a swap; after an accepted swap they can chat and rate each other."
 		},
 		"highlights": {
 			"de": [
@@ -31,7 +31,7 @@
 				"Planning a Firestore data model with several related collections and a subcollection for messages",
 				"Updating several documents with writeBatch, so related changes succeed or fail together",
 				"Writing Firestore security rules: resource.data (before) and request.resource.data (after), allowing only certain fields to change, and why rules are not filters",
-				"Splitting pages into server components that load data and client components for the logged-in user, and finding a race condition between the AuthGuard and sign-up"
+				"Splitting pages into Server Components that load data and Client Components for the logged-in user, and finding a race condition between the AuthGuard and sign-up"
 			]
 		},
 		"technologies": [
@@ -109,7 +109,7 @@
 				"API mit einer Postman-Collection getestet: 15 Anfragen, jede prüft ihren Statuscode"
 			],
 			"en": [
-				"Own REST API (POST, GET, DELETE) with validation and the right status codes: 201, 400, 404, 405 and 409",
+				"Custom REST API (POST, GET, DELETE) with validation and the right status codes: 201, 400, 404, 405 and 409",
 				"Random unique short code or a custom code as the Firestore document ID; the short link counts every click safely with increment(1) and redirects",
 				"Dashboard with all links, debounced live search (400 ms) and delete",
 				"API tested with a Postman collection: 15 requests, each one checks its status code"
@@ -125,7 +125,7 @@
 			"en": [
 				"Designing REST API routes in Next.js and validating requests on the server before changing any data",
 				"Keeping every API call in one service layer that turns server errors into JavaScript errors",
-				"Choosing between server and client components on purpose: the redirect runs entirely on the server",
+				"Choosing between Server and Client Components on purpose: the redirect runs entirely on the server",
 				"Keeping the data layer separate, so moving from a JSON file to Cloud Firestore only touched the database functions, and why files don't work as a database on Vercel"
 			]
 		},
@@ -191,8 +191,8 @@
 		"title": "Job Application",
 		"slug": "job-application",
 		"description": {
-			"de": "Bewerbungsformular in vier Schritten mit React Hook Form, Zod und React-Bootstrap. Jedes Feld wird geprüft, eine angefangene Bewerbung bleibt nach einem Neuladen erhalten, und nach einer Übersicht aller Angaben wird die Bewerbung samt CV an eine Test-API gesendet.",
-			"en": "A four-step job application form built with React Hook Form, Zod and React-Bootstrap. Every field is validated, an unfinished application survives a page reload, and after a review page the application is sent with the CV file to a test API."
+			"de": "Bewerbungsformular in vier Schritten mit React Hook Form, Zod und React Bootstrap. Jedes Feld wird geprüft, eine angefangene Bewerbung bleibt nach einem Neuladen erhalten, und nach einer Übersicht aller Angaben wird die Bewerbung samt CV an eine Test-API gesendet.",
+			"en": "A four-step job application form built with React Hook Form, Zod and React Bootstrap. Every field is validated, an unfinished application survives a page reload, and after a review page the application is sent with the CV file to a test API."
 		},
 		"highlights": {
 			"de": [
@@ -204,7 +204,7 @@
 			"en": [
 				"Each step is validated on its own before moving on; errors appear when a field loses focus, not while typing",
 				"Any number of previous jobs with useFieldArray; overlapping jobs are merged so total experience never counts the same time twice",
-				"CV upload limited to PDF up to 2 MB, sent together with the form data as FormData, with loading and error states",
+				"CV upload limited to PDF files up to 2 MB, sent together with the form data as FormData, with loading and error states",
 				"Validation with a Zod schema per step, kept in one place instead of the components; a warning appears when the entered experience doesn't match the job history"
 			]
 		},
@@ -265,7 +265,7 @@
 			],
 			"en": [
 				"Solving prop drilling with createContext, a Provider and custom hooks",
-				"Modelling state changes as reducer actions and updating nested state immutably",
+				"Modeling state changes as reducer actions and updating nested state immutably",
 				"Combining multiple contexts in one app and syncing state with localStorage through useEffect",
 				"Handling loading, error and \"not found\" states for async data"
 			]

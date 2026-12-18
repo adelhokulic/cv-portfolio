@@ -6,26 +6,26 @@ const translations = {
 			about: "Über mich",
 			contact: "Kontakt",
 			openMenu: "Menü öffnen",
-			toggleTheme: "Theme wechseln",
+			toggleTheme: "Farbschema wechseln",
 			toggleLanguage: "Switch to English",
 		},
 		home: {
 			greeting: "Hallo, ich bin",
 			role: "Frontend Developer",
 			intro:
-				"Ursprünglich aus Bosnien und Herzegowina, heute in Berlin zu Hause. Ich baue schnelle, responsive React-Anwendungen mit sauberem State-Management und echten APIs.",
+				"Ich baue schnelle, responsive React-Anwendungen mit sauberem State-Management und echten APIs.",
 			viewProjects: "Projekte ansehen",
 			contactMe: "Kontakt aufnehmen",
 			featuredTitle: "Ausgewählte Projekte",
 			allProjects: "Alle Projekte →",
 			aboutTitle: "Über mich",
 			aboutText:
-				"Aufgewachsen in Bosnien und Herzegowina, angekommen in Berlin. Ich verbinde gern Design und Logik und lerne jeden Tag dazu, von HTML und CSS bis zu React, Next.js und Firebase.",
+				"Ich lebe in Berlin, verbinde gern Design und Logik und lerne jeden Tag dazu.",
 			moreAboutMe: "Mehr über mich →",
 			status: "Offen für neue Stellen",
 			locationTitle: "Standort",
 			location: "Berlin, Deutschland",
-			origin: "Ursprünglich aus Bosnien und Herzegowina",
+			workMode: "Vor Ort oder remote",
 			stackTitle: "Mein Stack",
 			learningTitle: "Aktuell lerne ich",
 			learning: "MongoDB",
@@ -70,12 +70,12 @@ const translations = {
 		},
 		about: {
 			title: "Über mich",
-			lead: "Ich komme aus Bosnien und Herzegowina, einem Land, in dem sich Ost und West seit Jahrhunderten begegnen, und lebe heute in Berlin, einer Stadt, die sich ständig neu erfindet. Vielleicht verbinde ich deshalb so gern Dinge: Design und Logik, Idee und Code.",
+			lead: "Ich lebe in Berlin und verbinde gern Dinge, die auf den ersten Blick nicht zusammenpassen: Design und Logik, Idee und Code.",
 			text1:
-				"Meinen Weg ins Frontend habe ich über das Mentoring-Programm ITMentorstva gefunden, Schritt für Schritt von HTML und CSS bis zu React, Next.js und Firebase. Am Frontend begeistert mich, dass man das Ergebnis sofort sieht: Jede Zeile Code wird zu etwas, das ein Mensch anklicken kann.",
+				"Meinen Weg ins Frontend habe ich über das Mentoring-Programm ITMentorstva gefunden und mich Schritt für Schritt von HTML und CSS bis zu React, Next.js und Firebase vorgearbeitet. Am Frontend begeistert mich, dass man das Ergebnis sofort sieht: Jede Zeile Code wird zu etwas, das ein Mensch anklicken kann.",
 			text2:
-				"Jetzt suche ich eine Stelle als Frontend Developer, in einem Team, von dem ich lernen und dem ich etwas zurückgeben kann.",
-			cta: "Lass uns reden",
+				"Jetzt suche ich eine Stelle als Frontend Developer in einem Team, von dem ich lernen und dem ich etwas zurückgeben kann.",
+			cta: "Lass uns sprechen",
 			skills: "Skills",
 			languagesTitle: "Sprachen",
 			languages: [
@@ -161,7 +161,7 @@ const translations = {
 		},
 		cv: {
 			title: "Lebenslauf",
-			download: "Lebenslauf herunterladen (PDF)",
+			download: "Lebenslauf (PDF)",
 		},
 		footer: {
 			builtWith: "Gebaut mit React und React Bootstrap",
@@ -187,7 +187,7 @@ const translations = {
 		},
 		privacy: {
 			title: "Datenschutzerklärung",
-			updated: "Stand: November 2026",
+			updated: "Stand: Dezember 2026",
 			sections: [
 				{
 					heading: "Verantwortlicher",
@@ -239,30 +239,30 @@ const translations = {
 			greeting: "Hi, I'm",
 			role: "Frontend Developer",
 			intro:
-				"Originally from Bosnia and Herzegovina, now at home in Berlin. I build fast, responsive React applications with clean state management and real APIs.",
+				"I build fast, responsive React applications with clean state management and real APIs.",
 			viewProjects: "View projects",
 			contactMe: "Get in touch",
 			featuredTitle: "Featured projects",
 			allProjects: "All projects →",
 			aboutTitle: "About me",
 			aboutText:
-				"Grew up in Bosnia and Herzegovina, settled in Berlin. I enjoy combining design and logic and learn something new every day, from HTML and CSS to React, Next.js and Firebase.",
+				"I live in Berlin, enjoy combining design and logic and learn something new every day.",
 			moreAboutMe: "More about me →",
 			status: "Open to new roles",
 			locationTitle: "Location",
 			location: "Berlin, Germany",
-			origin: "Originally from Bosnia and Herzegovina",
+			workMode: "On-site or remote",
 			stackTitle: "My stack",
 			learningTitle: "Currently learning",
 			learning: "MongoDB",
 			learningText:
 				"After MySQL, I'm now getting into document-based databases. Next up: Python and Django.",
-			projectsCount: "projects online",
+			projectsCount: "Projects online",
 			reposTitle: "GitHub & LinkedIn",
-			reposText: "The code of every project and my professional profile.",
+			reposText: "The code for every project and my professional profile.",
 			ctaTitle: "Let's talk!",
 			ctaText:
-				"Looking for a motivated Frontend Developer in Berlin or remote? I'm looking forward to your message.",
+				"Looking for a motivated Frontend Developer in Berlin or remote? I look forward to hearing from you.",
 		},
 		projects: {
 			title: "Projects",
@@ -296,11 +296,11 @@ const translations = {
 		},
 		about: {
 			title: "About me",
-			lead: "I come from Bosnia and Herzegovina, a country where East and West have met for centuries, and today I live in Berlin, a city that keeps reinventing itself. Maybe that's why I love connecting things: design and logic, idea and code.",
+			lead: "I live in Berlin and love connecting things that don't seem to fit together at first: design and logic, idea and code.",
 			text1:
-				"I found my way into frontend development through the ITMentorstva mentorship program, step by step from HTML and CSS to React, Next.js and Firebase. What I love about frontend is that you see the result right away: every line of code becomes something a person can click.",
+				"I found my way into frontend development through the ITMentorstva mentorship program and worked my way up step by step, from HTML and CSS to React, Next.js and Firebase. What I love about frontend is that you see the result right away: every line of code becomes something a person can click.",
 			text2:
-				"Now I'm looking for a role as a Frontend Developer, in a team I can learn from and give something back to.",
+				"Now I'm looking for a Frontend Developer role in a team I can learn from and give something back to.",
 			cta: "Let's talk",
 			skills: "Skills",
 			languagesTitle: "Languages",
@@ -344,12 +344,12 @@ const translations = {
 			errorMessage: "The message must be at least 10 characters long.",
 			thanks: "Thank you",
 			successText:
-				"Your message has arrived. I'll get back to you as soon as possible.",
+				"Your message has been sent. I'll get back to you as soon as possible.",
 		},
 		notFound: {
 			title: "Page not found.",
 			text: "The page you are looking for does not exist or has been moved.",
-			backHome: "Back to home",
+			backHome: "Back to homepage",
 		},
 		meta: {
 			home: {
@@ -387,7 +387,7 @@ const translations = {
 		},
 		cv: {
 			title: "CV",
-			download: "Download CV (PDF, German)",
+			download: "CV (PDF, German)",
 		},
 		footer: {
 			builtWith: "Built with React and React Bootstrap",
@@ -413,7 +413,7 @@ const translations = {
 		},
 		privacy: {
 			title: "Privacy Policy",
-			updated: "Last updated: November 2026",
+			updated: "Last updated: December 2026",
 			sections: [
 				{
 					heading: "Controller",

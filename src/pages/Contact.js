@@ -82,7 +82,7 @@ const Contact = () => {
 							<p className="fw-semibold mb-0">📍 {t.contact.location}</p>
 						</div>
 						<div>
-							<p className="bento-label mb-1">E-Mail</p>
+							<p className="bento-label mb-1">{t.contact.emailLabel}</p>
 							<a href="mailto:info@adelhokulic.de">info@adelhokulic.de</a>
 						</div>
 						<div>
