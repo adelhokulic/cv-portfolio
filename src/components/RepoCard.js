@@ -5,27 +5,22 @@ const RepoCard = ({ repo }) => {
 	const { t } = useLanguage();
 
 	return (
-		<article className="bento-card d-flex flex-column gap-2 p-4">
-			<h3 className="repo-card__name mb-1">{repo.name}</h3>
+		<article className="repo-card">
+			<h3 className="repo-card__name">{repo.name}</h3>
 
-			<p className="repo-card__description mb-1">
+			<p className="repo-card__description">
 				{repo.description ? repo.description : t.github.noDescription}
 			</p>
 
-			<div className="d-flex flex-wrap gap-3 small text-body-secondary">
-				{repo.language && (
-					<span className="d-inline-flex align-items-center gap-2">
-						<span className="repo-card__dot" aria-hidden="true"></span>
-						{repo.language}
-					</span>
-				)}
+			<div className="repo-card__meta">
+				{repo.language && <span>{repo.language}</span>}
 				<span>
 					{t.github.updated}{" "}
 					{new Date(repo.updated_at).toLocaleDateString(t.github.dateLocale)}
 				</span>
 			</div>
 
-			<div className="d-flex gap-2 mt-auto pt-3">
+			<div className="repo-card__actions">
 				<Button
 					href={repo.html_url}
 					target="_blank"

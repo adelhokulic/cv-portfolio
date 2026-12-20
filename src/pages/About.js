@@ -1,102 +1,89 @@
 import { Link } from "react-router-dom";
-import Row from "react-bootstrap/Row";
-import Col from "react-bootstrap/Col";
+import Container from "react-bootstrap/Container";
 import Button from "react-bootstrap/Button";
 import { useLanguage } from "../context/LanguageContext";
 import PageMeta from "../components/PageMeta";
 import Roadmap from "../components/Roadmap";
 
-const skills = [
-	"HTML",
-	"CSS",
-	"Tailwind CSS",
-	"Bootstrap",
-	"JavaScript",
-	"TypeScript",
-	"React",
-	"React Router",
-	"Context API",
-	"useReducer",
-	"Next.js",
-	"React Hook Form",
-	"Zod",
-	"Firebase",
-	"MySQL",
-	"REST APIs",
-	"Axios",
-	"Git & GitHub",
+const skillGroups = [
+	{
+		key: "frontend",
+		skills: [
+			"TypeScript",
+			"JavaScript",
+			"React (Hooks, Context, React Router)",
+			"Next.js",
+			"HTML",
+			"CSS",
+		],
+	},
+	{ key: "forms", skills: ["React Hook Form", "Zod"] },
+	{ key: "styling", skills: ["Tailwind CSS", "Bootstrap"] },
+	{ key: "backend", skills: ["REST APIs", "Firebase", "MySQL", "MongoDB"] },
+	{ key: "tools", skills: ["Git & GitHub", "Docker", "Linux", "Vercel"] },
 ];
 
 const About = () => {
 	const { t } = useLanguage();
 
 	return (
-		<section>
+		<Container as="section" fluid className="page page--narrow">
 			<PageMeta
 				title={t.meta.about.title}
 				description={t.meta.about.description}
 			/>
-			<h1 className="page-title mb-4">{t.about.title}</h1>
+			<h1 className="page-title">{t.about.title}</h1>
 
-			<Row className="g-4 g-lg-5">
-				<Col lg={7}>
-					<p className="fs-5 fw-medium text-body-emphasis mb-4">
-						{t.about.lead}
-					</p>
-					<p className="text-body-secondary mb-3">{t.about.text1}</p>
-					<p className="text-body-secondary mb-4">{t.about.text2}</p>
-					<div className="d-flex flex-wrap gap-2">
-						<Button as={Link} to="/contact" size="lg">
-							{t.about.cta}
-						</Button>
-						<Button
-							href="/Lebenslauf-Adel-Hokulic.pdf"
-							download
-							size="lg"
-							variant="outline-secondary"
-						>
-							{t.cv.download}
-						</Button>
-					</div>
-				</Col>
+			<div className="about-text">
+				<p className="about-text__lead">{t.about.lead}</p>
+				<p>{t.about.text1}</p>
+				<p>{t.about.text2}</p>
+				<div className="button-row">
+					<Button as={Link} to="/contact" size="lg">
+						{t.about.cta}
+					</Button>
+					<Button
+						href="/Lebenslauf-Adel-Hokulic.pdf"
+						download
+						size="lg"
+						variant="outline-secondary"
+					>
+						{t.cv.download}
+					</Button>
+				</div>
+			</div>
 
-				<Col lg={5}>
-					<div className="bento-card h-auto">
-						<p className="bento-label">{t.about.skills}</p>
-						<div className="d-flex flex-wrap gap-2">
-							{skills.map((skill) => {
-								return (
-									<span key={skill} className="tech-pill">
-										{skill}
-									</span>
-								);
-							})}
-						</div>
-					</div>
+			<div className="about-grid">
+				<section>
+					<h2 className="section-title">{t.about.skills}</h2>
+					<dl className="skill-list">
+						{skillGroups.map((group) => {
+							return (
+								<div key={group.key}>
+									<dt>{t.about.skillGroups[group.key]}</dt>
+									<dd>{group.skills.join(", ")}</dd>
+								</div>
+							);
+						})}
+					</dl>
+				</section>
 
-					<div className="bento-card h-auto mt-4">
-						<p className="bento-label">{t.about.languagesTitle}</p>
-						<ul className="list-unstyled mb-0 d-flex flex-column gap-3">
-							{t.about.languages.map((item) => {
-								return (
-									<li
-										key={item.name}
-										className="d-flex justify-content-between align-items-center"
-									>
-										<span className="fw-semibold">{item.name}</span>
-										<span className="tech-pill tech-pill--sm">
-											{item.level}
-										</span>
-									</li>
-								);
-							})}
-						</ul>
-					</div>
-				</Col>
-			</Row>
-
-			<Roadmap />
-		</section>
+				<section>
+					<h2 className="section-title">{t.about.languagesTitle}</h2>
+					<dl className="language-list">
+						{t.about.languages.map((item) => {
+							return (
+								<div key={item.name}>
+									<dt>{item.name}</dt>
+									<dd>{item.level}</dd>
+								</div>
+							);
+						})}
+					</dl>
+					<Roadmap />
+				</section>
+			</div>
+		</Container>
 	);
 };
 

@@ -1,124 +1,142 @@
 import { Link, useParams } from "react-router-dom";
-import Row from "react-bootstrap/Row";
-import Col from "react-bootstrap/Col";
+import Container from "react-bootstrap/Container";
 import Button from "react-bootstrap/Button";
 import projects from "../data/projects.json";
-import Reveal from "../components/Reveal";
 import { useLanguage } from "../context/LanguageContext";
 import PageMeta from "../components/PageMeta";
 
 const ProjectDetail = () => {
 	const { slug } = useParams();
 	const { language, t } = useLanguage();
-	const project = projects.find((project) => project.slug === slug);
+	const index = projects.findIndex((project) => project.slug === slug);
+	const project = projects[index];
 
 	if (!project) {
 		return (
-			<section className="text-center py-5">
+			<Container as="section" fluid className="page page--center">
 				<PageMeta
 					title={t.meta.notFound.title}
 					description={t.projectDetail.notFoundText}
 				/>
-				<p className="not-found-code mb-3">404</p>
-				<h1 className="h3 fw-bold mb-2">{t.projectDetail.notFoundTitle}</h1>
-				<p className="text-body-secondary mb-4">
-					{t.projectDetail.notFoundText}
-				</p>
+				<p className="not-found-code">404</p>
+				<h1 className="page-title">{t.projectDetail.notFoundTitle}</h1>
+				<p className="page-intro">{t.projectDetail.notFoundText}</p>
 				<Button as={Link} to="/projects">
 					{t.projectDetail.backToProjects}
 				</Button>
-			</section>
+			</Container>
 		);
 	}
 
+	const previous = projects[index === 0 ? projects.length - 1 : index - 1];
+	const next = projects[index === projects.length - 1 ? 0 : index + 1];
+
 	return (
-		<Row className="justify-content-center">
+		<article>
 			<PageMeta
 				title={project.title}
 				description={project.description[language]}
 			/>
-			<Col lg={10} xl={9}>
-				<article>
-					<Link
-						to="/projects"
-						className="link-secondary text-decoration-none d-inline-block mb-4"
-					>
+			<header className="detail-band" style={{ "--band-color": project.color }}>
+				<div className="detail-band__inner">
+					<Link to="/projects" className="detail-band__back">
 						{t.projectDetail.back}
 					</Link>
-
-					<header className="mb-4">
-						<h1 className="page-title mb-3">{project.title}</h1>
-						<p className="lead-muted mb-3">{project.description[language]}</p>
-
-						<div className="d-flex flex-wrap gap-2 mb-4">
-							{project.technologies.map((technology) => {
-								return (
-									<span key={technology} className="tech-pill">
-										{technology}
-									</span>
-								);
-							})}
-						</div>
-
-						<div className="d-flex flex-wrap gap-2">
-							{project.demo !== "" && (
-								<Button href={project.demo} target="_blank" rel="noreferrer">
-									{t.projectDetail.demo}
-								</Button>
-							)}
+					<h1 className="detail-band__title">{project.title}</h1>
+					<p className="detail-band__summary">{project.summary[language]}</p>
+					<div className="detail-band__actions">
+						{project.demo !== "" && (
 							<Button
-								href={project.github}
+								href={project.demo}
 								target="_blank"
 								rel="noreferrer"
-								variant="outline-secondary"
+								variant="band"
+								size="lg"
 							>
-								{t.projectDetail.code}
+								{t.projectDetail.demo}
 							</Button>
-						</div>
-					</header>
+						)}
+						<Button
+							href={project.github}
+							target="_blank"
+							rel="noreferrer"
+							variant="band-outline"
+							size="lg"
+						>
+							{t.projectDetail.code}
+						</Button>
+					</div>
+				</div>
+			</header>
 
-					<img
-						className="detail-image mb-5"
-						src={project.image}
-						alt={project.title}
-					/>
+			<Container fluid className="page detail">
+				<img
+					className="detail__image"
+					src={project.image}
+					alt={project.title}
+				/>
 
-					<section>
-						<h2 className="section-title mb-4">{t.projectDetail.features}</h2>
+				<div className="detail__body">
+					<div className="detail__main">
+						<h2>{t.projectDetail.about}</h2>
+						<p>{project.description[language]}</p>
 
-						<Row xs={1} md={2} className="g-3">
-							{project.highlights[language].map((highlight, index) => {
-								return (
-									<Col key={highlight}>
-										<Reveal delay={index * 100}>
-											<div className="bento-card d-flex gap-3 p-4">
-												<span className="highlight-check">✓</span>
-												<span>{highlight}</span>
-											</div>
-										</Reveal>
-									</Col>
-								);
+						<h2>{t.projectDetail.features}</h2>
+						<ul>
+							{project.highlights[language].map((highlight) => {
+								return <li key={highlight}>{highlight}</li>;
 							})}
-						</Row>
-					</section>
+						</ul>
 
-					{project.learned && (
-						<section className="mt-5">
-							<h2 className="section-title mb-4">{t.projectDetail.learned}</h2>
-							<Reveal>
-								<div className="bento-card h-auto p-4 p-lg-5">
-									<ol className="learned-list mb-0">
-										{project.learned[language].map((item) => {
-											return <li key={item}>{item}</li>;
-										})}
-									</ol>
-								</div>
-							</Reveal>
-						</section>
-					)}
-				</article>
-			</Col>
-		</Row>
+						{project.learned && (
+							<>
+								<h2>{t.projectDetail.learned}</h2>
+								<ul>
+									{project.learned[language].map((item) => {
+										return <li key={item}>{item}</li>;
+									})}
+								</ul>
+							</>
+						)}
+					</div>
+
+					<aside className="detail__side">
+						<h3>{t.projectDetail.technologies}</h3>
+						<ul>
+							{project.technologies.map((technology) => {
+								return <li key={technology}>{technology}</li>;
+							})}
+						</ul>
+						<h3>{t.projectDetail.links}</h3>
+						<ul>
+							{project.demo !== "" && (
+								<li>
+									<a href={project.demo} target="_blank" rel="noreferrer">
+										Demo
+									</a>
+								</li>
+							)}
+							<li>
+								<a href={project.github} target="_blank" rel="noreferrer">
+									GitHub
+								</a>
+							</li>
+						</ul>
+					</aside>
+				</div>
+
+				<nav className="detail__pager">
+					<Link to={`/projects/${previous.slug}`}>
+						<small>{t.projectDetail.previous}</small>
+						{previous.title}
+					</Link>
+					<Link to={`/projects/${next.slug}`} className="detail__pager-next">
+						<small>{t.projectDetail.next}</small>
+						{next.title}
+					</Link>
+				</nav>
+			</Container>
+		</article>
 	);
 };
 

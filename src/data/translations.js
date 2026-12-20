@@ -10,56 +10,41 @@ const translations = {
 			toggleLanguage: "Switch to English",
 		},
 		home: {
-			greeting: "Hallo, ich bin",
-			role: "Frontend Developer",
-			intro:
-				"Ich baue schnelle, responsive React-Anwendungen mit sauberem State-Management und echten APIs.",
-			viewProjects: "Projekte ansehen",
-			contactMe: "Kontakt aufnehmen",
-			featuredTitle: "Ausgewählte Projekte",
-			allProjects: "Alle Projekte →",
-			aboutTitle: "Über mich",
-			aboutText:
-				"Ich lebe in Berlin, verbinde gern Design und Logik und lerne jeden Tag dazu.",
-			moreAboutMe: "Mehr über mich →",
-			status: "Offen für neue Stellen",
-			locationTitle: "Standort",
-			location: "Berlin, Deutschland",
-			workMode: "Vor Ort oder remote",
+			role: "Frontend Developer in Berlin.",
 			stackTitle: "Mein Stack",
-			learningTitle: "Aktuell lerne ich",
-			learning: "MongoDB",
-			learningText:
-				"Nach MySQL arbeite ich mich jetzt in dokumentenbasierte Datenbanken ein. Als Nächstes: Python und Django.",
-			projectsCount: "Projekte online",
-			reposTitle: "GitHub & LinkedIn",
-			reposText: "Der Code zu jedem Projekt und mein berufliches Profil.",
-			ctaTitle: "Lass uns sprechen!",
-			ctaText:
-				"Du suchst einen motivierten Frontend Developer in Berlin oder remote? Ich freue mich auf deine Nachricht.",
+			intro:
+				"Ich baue Webanwendungen mit React und Next.js. Mein letztes Projekt ist BookSwap, eine Plattform zum Büchertauschen mit Firebase, Echtzeit-Chat und eigenen Security Rules.",
+			contactMe: "Kontakt",
+			viewProject: "Projekt ansehen",
+			ctaTitle:
+				"Ich suche eine Stelle als Frontend Developer, vor Ort in Berlin oder remote.",
+			ctaButton: "Schreib mir",
 		},
 		projects: {
 			title: "Projekte",
 			intro:
-				"Eine Auswahl meiner Projekte. Filtere nach Technologie, um zu sehen, wo ich was eingesetzt habe.",
+				"Alle Projekte sind online, der Code liegt auf GitHub. Mit dem Filter siehst du, wo ich welche Technologie eingesetzt habe.",
 			all: "Alle",
 			empty: "Keine Projekte mit dieser Technologie gefunden.",
-			details: "Details",
-			demo: "Live-Demo",
 		},
 		projectDetail: {
-			back: "← Alle Projekte",
+			back: "Alle Projekte",
 			code: "Code auf GitHub",
-			demo: "Live-Demo",
-			features: "Funktionen",
-			learned: "Was ich gelernt habe",
+			demo: "Live-Demo ansehen",
+			about: "Worum es geht",
+			features: "Was ich gebaut habe",
+			learned: "Was ich dabei gelernt habe",
+			technologies: "Technologien",
+			links: "Links",
+			previous: "Vorheriges Projekt",
+			next: "Nächstes Projekt",
 			notFoundTitle: "Projekt nicht gefunden.",
 			notFoundText: "Dieses Projekt existiert nicht oder wurde umbenannt.",
 			backToProjects: "Zurück zu den Projekten",
 		},
 		github: {
 			title: "Neu auf GitHub",
-			allRepos: "Alle Repositories →",
+			allRepos: "Alle Repositories",
 			intro:
 				"Woran ich gerade arbeite, automatisch geladen über die GitHub API.",
 			loading: "Repositories werden geladen…",
@@ -70,13 +55,20 @@ const translations = {
 		},
 		about: {
 			title: "Über mich",
-			lead: "Ich lebe in Berlin und verbinde gern Dinge, die auf den ersten Blick nicht zusammenpassen: Design und Logik, Idee und Code.",
+			lead: "Zur Webentwicklung bin ich über das Mentoring-Programm ITMentorstva gekommen. Angefangen habe ich mit HTML und CSS, heute arbeite ich vor allem mit React, Next.js und Firebase.",
 			text1:
-				"Meinen Weg ins Frontend habe ich über das Mentoring-Programm ITMentorstva gefunden und mich Schritt für Schritt von HTML und CSS bis zu React, Next.js und Firebase vorgearbeitet. Am Frontend begeistert mich, dass man das Ergebnis sofort sieht: Jede Zeile Code wird zu etwas, das ein Mensch anklicken kann.",
+				"Jedes Projekt auf dieser Seite ist online und hat seinen Code auf GitHub. Bei jedem steht, was ich gebaut und was ich dabei gelernt habe.",
 			text2:
 				"Jetzt suche ich eine Stelle als Frontend Developer in einem Team, von dem ich lernen und dem ich etwas zurückgeben kann.",
-			cta: "Lass uns sprechen",
-			skills: "Skills",
+			cta: "Schreib mir",
+			skills: "Womit ich arbeite",
+			skillGroups: {
+				frontend: "Frontend",
+				forms: "Formulare & Validierung",
+				styling: "Styling",
+				backend: "Backend & Datenbanken",
+				tools: "Tools & Workflow",
+			},
 			languagesTitle: "Sprachen",
 			languages: [
 				{ name: "Bosnisch", level: "Muttersprache" },
@@ -87,7 +79,7 @@ const translations = {
 		roadmap: {
 			title: "Mein Weg ins Backend",
 			intro:
-				"Im Frontend bin ich zu Hause. Jetzt baue ich Schritt für Schritt mein Backend-Wissen auf.",
+				"Nach MySQL lerne ich gerade MongoDB. Danach kommen Python und Django.",
 			status: {
 				done: "Abgeschlossen",
 				current: "Lerne ich gerade",
@@ -215,7 +207,7 @@ const translations = {
 				},
 				{
 					heading: "Schriftarten",
-					text: "Die Schriftart wird lokal von dieser Website geladen. Es besteht keine Verbindung zu Servern von Google.",
+					text: "Die Schriftarten werden lokal von dieser Website geladen. Es besteht keine Verbindung zu Servern von Google.",
 				},
 				{
 					heading: "Deine Rechte",
@@ -236,56 +228,41 @@ const translations = {
 			toggleLanguage: "Auf Deutsch wechseln",
 		},
 		home: {
-			greeting: "Hi, I'm",
-			role: "Frontend Developer",
-			intro:
-				"I build fast, responsive React applications with clean state management and real APIs.",
-			viewProjects: "View projects",
-			contactMe: "Get in touch",
-			featuredTitle: "Featured projects",
-			allProjects: "All projects →",
-			aboutTitle: "About me",
-			aboutText:
-				"I live in Berlin, enjoy combining design and logic and learn something new every day.",
-			moreAboutMe: "More about me →",
-			status: "Open to new roles",
-			locationTitle: "Location",
-			location: "Berlin, Germany",
-			workMode: "On-site or remote",
+			role: "Frontend Developer in Berlin.",
 			stackTitle: "My stack",
-			learningTitle: "Currently learning",
-			learning: "MongoDB",
-			learningText:
-				"After MySQL, I'm now getting into document-based databases. Next up: Python and Django.",
-			projectsCount: "Projects online",
-			reposTitle: "GitHub & LinkedIn",
-			reposText: "The code for every project and my professional profile.",
-			ctaTitle: "Let's talk!",
-			ctaText:
-				"Looking for a motivated Frontend Developer in Berlin or remote? I look forward to hearing from you.",
+			intro:
+				"I build web applications with React and Next.js. My latest project is BookSwap, a platform for swapping books, with Firebase, real-time chat and my own security rules.",
+			contactMe: "Contact",
+			viewProject: "View project",
+			ctaTitle:
+				"I'm looking for a Frontend Developer role, on-site in Berlin or remote.",
+			ctaButton: "Write to me",
 		},
 		projects: {
 			title: "Projects",
 			intro:
-				"A selection of my projects. Filter by technology to see where I used what.",
+				"All projects are online and their code is on GitHub. Use the filter to see where I used which technology.",
 			all: "All",
 			empty: "No projects found with this technology.",
-			details: "Details",
-			demo: "Live demo",
 		},
 		projectDetail: {
-			back: "← All projects",
+			back: "All projects",
 			code: "Code on GitHub",
-			demo: "Live demo",
-			features: "Features",
+			demo: "View live demo",
+			about: "What it is about",
+			features: "What I built",
 			learned: "What I learned",
+			technologies: "Technologies",
+			links: "Links",
+			previous: "Previous project",
+			next: "Next project",
 			notFoundTitle: "Project not found.",
 			notFoundText: "This project does not exist or has been renamed.",
 			backToProjects: "Back to projects",
 		},
 		github: {
 			title: "Latest on GitHub",
-			allRepos: "All repositories →",
+			allRepos: "All repositories",
 			intro:
 				"What I'm working on right now, loaded automatically from the GitHub API.",
 			loading: "Loading repositories…",
@@ -296,13 +273,20 @@ const translations = {
 		},
 		about: {
 			title: "About me",
-			lead: "I live in Berlin and love connecting things that don't seem to fit together at first: design and logic, idea and code.",
+			lead: "I got into web development through the ITMentorstva mentorship program. I started with HTML and CSS; today I mainly work with React, Next.js and Firebase.",
 			text1:
-				"I found my way into frontend development through the ITMentorstva mentorship program and worked my way up step by step, from HTML and CSS to React, Next.js and Firebase. What I love about frontend is that you see the result right away: every line of code becomes something a person can click.",
+				"Every project on this site is online and has its code on GitHub. Each one explains what I built and what I learned along the way.",
 			text2:
 				"Now I'm looking for a Frontend Developer role in a team I can learn from and give something back to.",
-			cta: "Let's talk",
-			skills: "Skills",
+			cta: "Write to me",
+			skills: "What I work with",
+			skillGroups: {
+				frontend: "Frontend",
+				forms: "Forms & validation",
+				styling: "Styling",
+				backend: "Backend & databases",
+				tools: "Tools & workflow",
+			},
 			languagesTitle: "Languages",
 			languages: [
 				{ name: "Bosnian", level: "Native" },
@@ -313,7 +297,7 @@ const translations = {
 		roadmap: {
 			title: "My path into backend",
 			intro:
-				"Frontend is where I feel at home. Now I'm building up my backend knowledge step by step.",
+				"After MySQL, I'm now learning MongoDB. Python and Django come next.",
 			status: {
 				done: "Completed",
 				current: "Currently learning",
@@ -441,7 +425,7 @@ const translations = {
 				},
 				{
 					heading: "Fonts",
-					text: "The font is loaded locally from this website. There is no connection to Google servers.",
+					text: "The fonts are loaded locally from this website. There is no connection to Google servers.",
 				},
 				{
 					heading: "Your rights",

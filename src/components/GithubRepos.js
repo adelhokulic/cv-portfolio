@@ -44,19 +44,19 @@ const GithubRepos = () => {
 	}, []);
 
 	return (
-		<section className="mt-5 pt-5 border-top">
-			<div className="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-2">
-				<h2 className="section-title mb-0">{t.github.title}</h2>
+		<section className="repos">
+			<div className="section-head">
+				<h2 className="section-title">{t.github.title}</h2>
 				<a
 					href="https://github.com/adelhokulic?tab=repositories"
-					className="bento-link"
+					className="text-link"
 					target="_blank"
 					rel="noreferrer"
 				>
 					{t.github.allRepos}
 				</a>
 			</div>
-			<p className="text-body-secondary mb-4">{t.github.intro}</p>
+			<p className="section-intro">{t.github.intro}</p>
 
 			{isLoading && (
 				<div className="d-flex align-items-center justify-content-center gap-2 py-5 text-body-secondary">

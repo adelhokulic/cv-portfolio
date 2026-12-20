@@ -2,9 +2,14 @@
 	{
 		"title": "BookSwap",
 		"slug": "book-swap",
+		"color": "#c4471d",
 		"description": {
 			"de": "Full-Stack-Plattform zum Tauschen von Büchern mit Next.js und Firebase. Nutzer bieten ihre Bücher an, durchsuchen die Bücher anderer Leser und schlagen einen Tausch vor; nach einem angenommenen Tausch können sie chatten und sich gegenseitig bewerten.",
 			"en": "A full-stack book-swapping platform built with Next.js and Firebase. Users offer their books, browse books from other readers and propose a swap; after an accepted swap they can chat and rate each other."
+		},
+		"summary": {
+			"de": "Bücher tauschen statt kaufen: Angebote, Tauschanfragen und Chat in Echtzeit.",
+			"en": "Swap books instead of buying them: offers, swap requests and real-time chat."
 		},
 		"highlights": {
 			"de": [
@@ -49,9 +54,14 @@
 	{
 		"title": "GymRat",
 		"slug": "gymrat",
+		"color": "#3048c8",
 		"description": {
 			"de": "Trainingstagebuch mit Login, gebaut mit React und TypeScript. Jeder Nutzer erfasst seine Workouts mit Übungen, bearbeitet sie direkt in der Liste und verfolgt seinen Fortschritt über Wochenstatistik, Wochenziel und persönliche Rekorde.",
 			"en": "A training journal with login, built with React and TypeScript. Each user logs workouts with exercises, edits them directly in the list and follows their progress through weekly statistics, a weekly goal and personal records."
+		},
+		"summary": {
+			"de": "Trainingstagebuch mit Login, Wochenziel und persönlichen Rekorden.",
+			"en": "Workout journal with login, weekly goal and personal records."
 		},
 		"highlights": {
 			"de": [
@@ -97,9 +107,14 @@
 	{
 		"title": "Route Snipper",
 		"slug": "route-snipper",
+		"color": "#5b3fa0",
 		"description": {
 			"de": "Full-Stack-Linkverkürzer mit Next.js: eigene REST API, Validierung auf dem Server, Klickzähler und eine Cloud-Firestore-Datenbank. Ich habe hier beide Seiten gebaut, die API und das Frontend, das sie nutzt.",
 			"en": "A full-stack link shortener built with Next.js: its own REST API, server-side validation, click tracking and a Cloud Firestore database. Here I built both sides, the API and the frontend that uses it."
+		},
+		"summary": {
+			"de": "Linkverkürzer mit eigener REST API, Klickzähler und Firestore.",
+			"en": "URL shortener with its own REST API, click counter and Firestore."
 		},
 		"highlights": {
 			"de": [
@@ -144,9 +159,14 @@
 	{
 		"title": "RecipeHub",
 		"slug": "recipe-hub",
+		"color": "#2b6b46",
 		"description": {
 			"de": "Rezeptseite mit Next.js (App Router) und der DummyJSON Recipes API. Jede Seite ist eine Server Component, die ihre Daten auf dem Server lädt, sodass der Browser kaum JavaScript herunterlädt.",
 			"en": "A recipe website built with Next.js (App Router) and the DummyJSON Recipes API. Every page is a Server Component that loads its data on the server, so the browser downloads very little JavaScript."
+		},
+		"summary": {
+			"de": "Rezepte suchen und filtern, fast komplett mit Server Components.",
+			"en": "Search and filter recipes, built almost entirely with Server Components."
 		},
 		"highlights": {
 			"de": [
@@ -190,9 +210,14 @@
 	{
 		"title": "Job Application",
 		"slug": "job-application",
+		"color": "#22577e",
 		"description": {
 			"de": "Bewerbungsformular in vier Schritten mit React Hook Form, Zod und React Bootstrap. Jedes Feld wird geprüft, eine angefangene Bewerbung bleibt nach einem Neuladen erhalten, und nach einer Übersicht aller Angaben wird die Bewerbung samt CV an eine Test-API gesendet.",
 			"en": "A four-step job application form built with React Hook Form, Zod and React Bootstrap. Every field is validated, an unfinished application survives a page reload, and after a review page the application is sent with the CV file to a test API."
+		},
+		"summary": {
+			"de": "Bewerbungsformular in vier Schritten mit Zod-Validierung und CV-Upload.",
+			"en": "Four-step job application form with Zod validation and CV upload."
 		},
 		"highlights": {
 			"de": [
@@ -238,9 +263,14 @@
 	{
 		"title": "Web Shop",
 		"slug": "web-shop",
+		"color": "#33302c",
 		"description": {
 			"de": "Responsiver Online-Shop mit Produkten aus der DummyJSON API. Der Warenkorb ist globaler State mit Context API und useReducer und bleibt auch nach einem Neuladen der Seite erhalten.",
 			"en": "A responsive online store with products from the DummyJSON API. The cart is global state built with Context API and useReducer and survives a page reload."
+		},
+		"summary": {
+			"de": "Online-Shop mit Warenkorb, Gutscheinen und drei Währungen.",
+			"en": "Online shop with cart, coupon codes and three currencies."
 		},
 		"highlights": {
 			"de": [

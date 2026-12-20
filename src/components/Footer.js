@@ -6,12 +6,12 @@ const Footer = () => {
 	const { t } = useLanguage();
 
 	return (
-		<footer className="app-footer py-4">
-			<Container className="d-flex flex-column flex-md-row justify-content-between gap-2">
+		<footer className="app-footer">
+			<Container fluid className="app-footer__inner">
 				<span>
 					© {new Date().getFullYear()} Adel Hokulic · {t.footer.builtWith}
 				</span>
-				<div className="d-flex flex-wrap gap-3">
+				<div className="app-footer__links">
 					<Link to="/impressum">{t.footer.impressum}</Link>
 					<Link to="/datenschutz">{t.footer.privacy}</Link>
 					<a

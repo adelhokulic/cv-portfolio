@@ -1,6 +1,5 @@
 import { useState } from "react";
-import Row from "react-bootstrap/Row";
-import Col from "react-bootstrap/Col";
+import Container from "react-bootstrap/Container";
 import Form from "react-bootstrap/Form";
 import Button from "react-bootstrap/Button";
 import Alert from "react-bootstrap/Alert";
@@ -64,86 +63,78 @@ const Contact = () => {
 	};
 
 	return (
-		<section>
+		<Container as="section" fluid className="page page--narrow">
 			<PageMeta
 				title={t.meta.contact.title}
 				description={t.meta.contact.description}
 			/>
-			<header className="mb-4">
-				<h1 className="page-title mb-2">{t.contact.title}</h1>
-				<p className="lead-muted mb-0">{t.contact.intro}</p>
-			</header>
+			<div className="contact-grid">
+				<div>
+					<h1 className="page-title">{t.contact.title}</h1>
+					<p className="page-intro">{t.contact.intro}</p>
+					<dl className="contact-info">
+						<div>
+							<dt>{t.contact.emailLabel}</dt>
+							<dd>
+								<a href="mailto:info@adelhokulic.de">info@adelhokulic.de</a>
+							</dd>
+						</div>
+						<div>
+							<dt>GitHub</dt>
+							<dd>
+								<a
+									href="https://github.com/adelhokulic"
+									target="_blank"
+									rel="noreferrer"
+								>
+									github.com/adelhokulic
+								</a>
+							</dd>
+						</div>
+						<div>
+							<dt>LinkedIn</dt>
+							<dd>
+								<a
+									href="https://www.linkedin.com/in/adelhokulic"
+									target="_blank"
+									rel="noreferrer"
+								>
+									linkedin.com/in/adelhokulic
+								</a>
+							</dd>
+						</div>
+						<div>
+							<dt>{t.contact.locationLabel}</dt>
+							<dd>{t.contact.location}</dd>
+						</div>
+						<div>
+							<dt>{t.contact.availabilityLabel}</dt>
+							<dd>{t.contact.availability}</dd>
+						</div>
+						<div>
+							<dt>{t.cv.title}</dt>
+							<dd>
+								<a href="/Lebenslauf-Adel-Hokulic.pdf" download>
+									{t.cv.download}
+								</a>
+							</dd>
+						</div>
+					</dl>
+				</div>
 
-			<Row className="g-4">
-				<Col lg={4}>
-					<div className="bento-card h-auto d-flex flex-column gap-4">
-						<div>
-							<p className="bento-label mb-1">{t.contact.locationLabel}</p>
-							<p className="fw-semibold mb-0">📍 {t.contact.location}</p>
-						</div>
-						<div>
-							<p className="bento-label mb-1">{t.contact.emailLabel}</p>
-							<a href="mailto:info@adelhokulic.de">info@adelhokulic.de</a>
-						</div>
-						<div>
-							<p className="bento-label mb-1">GitHub</p>
-							<a
-								href="https://github.com/adelhokulic"
-								target="_blank"
-								rel="noreferrer"
-							>
-								github.com/adelhokulic
-							</a>
-						</div>
-						<div>
-							<p className="bento-label mb-1">LinkedIn</p>
-							<a
-								href="https://www.linkedin.com/in/adelhokulic"
-								target="_blank"
-								rel="noreferrer"
-							>
-								linkedin.com/in/adelhokulic
-							</a>
-						</div>
-						<div>
-							<p className="bento-label mb-1">{t.contact.availabilityLabel}</p>
-							<span className="status-badge">
-								<span className="status-dot" aria-hidden="true"></span>
-								{t.contact.availability}
-							</span>
-						</div>
-						<div>
-							<p className="bento-label mb-2">{t.cv.title}</p>
-							<Button
-								href="/Lebenslauf-Adel-Hokulic.pdf"
-								download
-								size="sm"
-								variant="outline-secondary"
-							>
-								{t.cv.download}
-							</Button>
-						</div>
-					</div>
-				</Col>
-
-				<Col lg={8}>
-					<div className="bento-card h-auto p-4 p-lg-5">
+				<div>
+					<div className="contact-form">
 						{isFormSent ? (
-							<div className="text-center py-4">
-								<div className="success-icon mb-3">✓</div>
-								<h2 className="h3 fw-bold mb-2">
+							<div className="contact-success">
+								<h2 className="section-title">
 									{t.contact.thanks}, {form.name}!
 								</h2>
-								<p className="text-body-secondary mb-0">
-									{t.contact.successText}
-								</p>
+								<p>{t.contact.successText}</p>
 							</div>
 						) : (
 							<Form onSubmit={handleSubmit} noValidate>
 								<Form.Group className="mb-3" controlId="name">
-									<Form.Label className="fw-semibold">
-										{t.contact.nameLabel}
-									</Form.Label>
+									<Form.Label>{t.contact.nameLabel}</Form.Label>
 									<Form.Control
 										type="text"
 										name="name"
@@ -160,9 +151,7 @@ const Contact = () => {
 								</Form.Group>
 
 								<Form.Group className="mb-3" controlId="email">
-									<Form.Label className="fw-semibold">
-										{t.contact.emailLabel}
-									</Form.Label>
+									<Form.Label>{t.contact.emailLabel}</Form.Label>
 									<Form.Control
 										type="email"
 										name="email"
@@ -181,9 +170,7 @@ const Contact = () => {
 								</Form.Group>
 
 								<Form.Group className="mb-4" controlId="message">
-									<Form.Label className="fw-semibold">
-										{t.contact.messageLabel}
-									</Form.Label>
+									<Form.Label>{t.contact.messageLabel}</Form.Label>
 									<Form.Control
 										as="textarea"
 										rows={6}
@@ -239,9 +226,9 @@ const Contact = () => {
 							</Form>
 						)}
 					</div>
-				</Col>
-			</Row>
-		</section>
+				</div>
+			</div>
+		</Container>
 	);
 };
 
