@@ -13,7 +13,7 @@ const translations = {
 			role: "Frontend Developer in Berlin.",
 			stackTitle: "Mein Stack",
 			intro:
-				"Ich baue Webanwendungen mit React und Next.js. Mein letztes Projekt ist BookSwap, eine Plattform zum Büchertauschen mit Firebase, Echtzeit-Chat und eigenen Security Rules.",
+				"Ich baue schnelle, responsive Anwendungen mit React und Next.js, mit sauberem State-Management und echten APIs. Mein letztes Projekt ist BookSwap, eine Plattform zum Büchertauschen mit Firebase, Echtzeit-Chat und eigenen Security Rules.",
 			contactMe: "Kontakt",
 			viewProject: "Projekt ansehen",
 			ctaTitle:
@@ -79,7 +79,7 @@ const translations = {
 		roadmap: {
 			title: "Mein Weg ins Backend",
 			intro:
-				"Nach MySQL lerne ich gerade MongoDB. Danach kommen Python und Django.",
+				"MySQL und MongoDB habe ich abgeschlossen, jetzt lerne ich Python. Danach kommt Django.",
 			status: {
 				done: "Abgeschlossen",
 				current: "Lerne ich gerade",
@@ -231,7 +231,7 @@ const translations = {
 			role: "Frontend Developer in Berlin.",
 			stackTitle: "My stack",
 			intro:
-				"I build web applications with React and Next.js. My latest project is BookSwap, a platform for swapping books, with Firebase, real-time chat and my own security rules.",
+				"I build fast, responsive React and Next.js applications with clean state management and real APIs. My latest project is BookSwap, a platform for swapping books, with Firebase, real-time chat and my own security rules.",
 			contactMe: "Contact",
 			viewProject: "View project",
 			ctaTitle:
@@ -297,7 +297,7 @@ const translations = {
 		roadmap: {
 			title: "My path into backend",
 			intro:
-				"After MySQL, I'm now learning MongoDB. Python and Django come next.",
+				"I've completed MySQL and MongoDB, and now I'm learning Python. Django comes next.",
 			status: {
 				done: "Completed",
 				current: "Currently learning",

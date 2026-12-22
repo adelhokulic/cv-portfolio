@@ -1,6 +1,6 @@
 [
 	{ "name": "MySQL", "status": "done" },
-	{ "name": "MongoDB", "status": "current" },
-	{ "name": "Python", "status": "planned" },
+	{ "name": "MongoDB", "status": "done" },
+	{ "name": "Python", "status": "current" },
 	{ "name": "Django", "status": "planned" }
 ]
